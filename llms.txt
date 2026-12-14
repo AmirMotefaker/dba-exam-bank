@@ -1,34 +1,34 @@
 # بانک سوالات آزمون DBA (DBA Exam Bank)
 
-> Free bilingual (Persian/English) question bank for the Iranian DBA (Doctor of Business Administration) entrance exam: **4766 questions** (3017 four-choice MCQ with correct answer + explanation, 1749 essay questions with suggested answers) across **21 specialized categories** — leadership, negotiation, PMBOK 7, PRINCE2, OKR, futures studies, HR, business law and more. A free interactive online exam (auto-scored, 5–50 questions) is included. No registration required. Hosted at https://amirmotefaker.github.io/dbaexam/ — content is in Persian; the app UI is bilingual (FA/EN).
+> Free bilingual (Persian/English) question bank for the Iranian DBA (Doctor of Business Administration) entrance exam: **5000 questions** (3248 four-choice MCQ with correct answer + explanation, 1752 essay questions with suggested answers) across **21 specialized categories** — leadership, negotiation, PMBOK 7, PRINCE2, OKR, futures studies, HR, business law and more. A free interactive online exam (auto-scored, 5–50 questions) is included. No registration required. Hosted at https://dbaexam.github.io/ — content is in Persian; the app UI is bilingual (FA/EN).
 
 Each question on the category pages is real bank content: the MCQs list all four options with the correct answer marked, plus an explanation; essay questions include a full suggested answer.
 
 ## Main app
-- [Home — online exam app (index.html)](https://amirmotefaker.github.io/dbaexam/): bilingual FA/EN app home with stats, features and featured categories.
-- [All categories (cats.html)](https://amirmotefaker.github.io/dbaexam/cats.html): grid of all 21 specialized categories.
-- [Online exam (exam.html)](https://amirmotefaker.github.io/dbaexam/exam.html): interactive MCQ exam with auto scoring and essay-review mode (5–50 questions, no registration).
-- [About & contact (about.html)](https://amirmotefaker.github.io/dbaexam/about.html): sources and contact information.
+- [Home — online exam app (index.html)](https://dbaexam.github.io/): bilingual FA/EN app home with stats, features and featured categories.
+- [All categories (cats.html)](https://dbaexam.github.io/cats.html): grid of all 21 specialized categories.
+- [Online exam (exam.html)](https://dbaexam.github.io/exam.html): interactive MCQ exam with auto scoring and essay-review mode (5–50 questions, no registration).
+- [About & contact (about.html)](https://dbaexam.github.io/about.html): sources and contact information.
 
 ## Question pages by category (21)
-- [رهبری سازمانی — Organizational Leadership](https://amirmotefaker.github.io/dbaexam/leadership.html): 153 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [مدیریت رفتار سازمانی — Organizational Behavior Management](https://amirmotefaker.github.io/dbaexam/organizational-behavior.html): 154 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [تفکر سیستمی — Systems Thinking](https://amirmotefaker.github.io/dbaexam/systems-thinking.html): 157 MCQ + 84 essay questions with answers, explanations and FAQs.
-- [اصول و فنون مذاکره — Principles & Art of Negotiation](https://amirmotefaker.github.io/dbaexam/negotiation.html): 132 MCQ + 107 essay questions with answers, explanations and FAQs.
-- [سرمایه‌گذاری برای مدیران — Investment for Managers](https://amirmotefaker.github.io/dbaexam/investment-for-managers.html): 149 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [PMBOK7 — PMBOK 7](https://amirmotefaker.github.io/dbaexam/pmbok7.html): 158 MCQ + 84 essay questions with answers, explanations and FAQs.
-- [حقوق کسب و کار — Business Law](https://amirmotefaker.github.io/dbaexam/business-law.html): 159 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [مدل‌های کسب و کار — Business Models](https://amirmotefaker.github.io/dbaexam/business-models.html): 187 MCQ + 88 essay questions with answers, explanations and FAQs.
-- [هوش مالی و قیمت‌گذاری — Financial Intelligence & Pricing](https://amirmotefaker.github.io/dbaexam/financial-intelligence-pricing.html): 161 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [مدیریت منابع انسانی — Human Resource Management](https://amirmotefaker.github.io/dbaexam/human-resource-management.html): 136 MCQ + 82 essay questions with answers, explanations and FAQs.
-- [مهارت‌های تصمیم‌گیری و حل مسئله — Decision-Making & Problem Solving](https://amirmotefaker.github.io/dbaexam/decision-making-problem-solving.html): 133 MCQ + 79 essay questions with answers, explanations and FAQs.
-- [تحول دیجیتال — Digital Transformation](https://amirmotefaker.github.io/dbaexam/digital-transformation.html): 131 MCQ + 79 essay questions with answers, explanations and FAQs.
-- [برنامه‌ریزی توسعه فردی — Personal Development Planning](https://amirmotefaker.github.io/dbaexam/personal-development.html): 134 MCQ + 84 essay questions with answers, explanations and FAQs.
-- [خلاقیت و نوآوری — Creativity & Innovation](https://amirmotefaker.github.io/dbaexam/creativity-innovation.html): 139 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [PRINCE2 — PRINCE2](https://amirmotefaker.github.io/dbaexam/prince2.html): 144 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [منابع انسانی مدل اورلیش — HR — The Ulrich Model](https://amirmotefaker.github.io/dbaexam/hr-ulrich-model.html): 124 MCQ + 66 essay questions with answers, explanations and FAQs.
-- [آینده‌پژوهی و مدیریت ریسک — Futures Studies & Risk Management](https://amirmotefaker.github.io/dbaexam/futures-studies-risk-management.html): 128 MCQ + 82 essay questions with answers, explanations and FAQs.
-- [همکاری‌های بین‌المللی — International Collaborations](https://amirmotefaker.github.io/dbaexam/international-collaborations.html): 139 MCQ + 82 essay questions with answers, explanations and FAQs.
-- [تنظیم بودجه OKR — OKR Budgeting](https://amirmotefaker.github.io/dbaexam/okr-budgeting.html): 121 MCQ + 84 essay questions with answers, explanations and FAQs.
-- [راهنمای مکاتبات اداری — Official Correspondence Guide](https://amirmotefaker.github.io/dbaexam/official-correspondence.html): 136 MCQ + 83 essay questions with answers, explanations and FAQs.
-- [آینده‌پژوهی — Futures Studies](https://amirmotefaker.github.io/dbaexam/futures-studies.html): 142 MCQ + 84 essay questions with answers, explanations and FAQs.
+- [رهبری سازمانی — Organizational Leadership](https://dbaexam.github.io/leadership.html): 153 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [مدیریت رفتار سازمانی — Organizational Behavior Management](https://dbaexam.github.io/organizational-behavior.html): 154 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [تفکر سیستمی — Systems Thinking](https://dbaexam.github.io/systems-thinking.html): 157 MCQ + 84 essay questions with answers, explanations and FAQs.
+- [اصول و فنون مذاکره — Principles & Art of Negotiation](https://dbaexam.github.io/negotiation.html): 132 MCQ + 107 essay questions with answers, explanations and FAQs.
+- [سرمایه‌گذاری برای مدیران — Investment for Managers](https://dbaexam.github.io/investment-for-managers.html): 149 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [PMBOK7 — PMBOK 7](https://dbaexam.github.io/pmbok7.html): 158 MCQ + 84 essay questions with answers, explanations and FAQs.
+- [حقوق کسب و کار — Business Law](https://dbaexam.github.io/business-law.html): 159 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [مدل‌های کسب و کار — Business Models](https://dbaexam.github.io/business-models.html): 187 MCQ + 88 essay questions with answers, explanations and FAQs.
+- [هوش مالی و قیمت‌گذاری — Financial Intelligence & Pricing](https://dbaexam.github.io/financial-intelligence-pricing.html): 161 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [مدیریت منابع انسانی — Human Resource Management](https://dbaexam.github.io/human-resource-management.html): 155 MCQ + 82 essay questions with answers, explanations and FAQs.
+- [مهارت‌های تصمیم‌گیری و حل مسئله — Decision-Making & Problem Solving](https://dbaexam.github.io/decision-making-problem-solving.html): 154 MCQ + 82 essay questions with answers, explanations and FAQs.
+- [تحول دیجیتال — Digital Transformation](https://dbaexam.github.io/digital-transformation.html): 150 MCQ + 79 essay questions with answers, explanations and FAQs.
+- [برنامه‌ریزی توسعه فردی — Personal Development Planning](https://dbaexam.github.io/personal-development.html): 153 MCQ + 84 essay questions with answers, explanations and FAQs.
+- [خلاقیت و نوآوری — Creativity & Innovation](https://dbaexam.github.io/creativity-innovation.html): 158 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [PRINCE2 — PRINCE2](https://dbaexam.github.io/prince2.html): 153 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [منابع انسانی مدل اورلیش — HR — The Ulrich Model](https://dbaexam.github.io/hr-ulrich-model.html): 136 MCQ + 66 essay questions with answers, explanations and FAQs.
+- [آینده‌پژوهی و مدیریت ریسک — Futures Studies & Risk Management](https://dbaexam.github.io/futures-studies-risk-management.html): 154 MCQ + 82 essay questions with answers, explanations and FAQs.
+- [همکاری‌های بین‌المللی — International Collaborations](https://dbaexam.github.io/international-collaborations.html): 152 MCQ + 82 essay questions with answers, explanations and FAQs.
+- [تنظیم بودجه OKR — OKR Budgeting](https://dbaexam.github.io/okr-budgeting.html): 158 MCQ + 84 essay questions with answers, explanations and FAQs.
+- [راهنمای مکاتبات اداری — Official Correspondence Guide](https://dbaexam.github.io/official-correspondence.html): 154 MCQ + 83 essay questions with answers, explanations and FAQs.
+- [آینده‌پژوهی — Futures Studies](https://dbaexam.github.io/futures-studies.html): 161 MCQ + 84 essay questions with answers, explanations and FAQs.
