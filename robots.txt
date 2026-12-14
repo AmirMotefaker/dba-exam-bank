@@ -1,0 +1,29 @@
+# بانک سوالات آزمون DBA — DBA Exam Bank
+# موتورهای جستجو و دستیارهای هوش مصنوعی به‌راحتی مجاز به خواندن و استناد هستند.
+
+User-agent: *
+Allow: /
+
+# AI / GEO crawlers — explicitly allowed
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://amirmotefaker.github.io/dba-exam-bank/sitemap.xml
