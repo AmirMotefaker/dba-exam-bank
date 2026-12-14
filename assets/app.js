@@ -198,6 +198,7 @@ function setLang(l) {
   document.documentElement.lang = l === 'fa' ? 'fa' : 'en';
   document.documentElement.dir = l === 'fa' ? 'rtl' : 'ltr';
   const lb = $('#langBtn'); if (lb) lb.textContent = l === 'fa' ? 'EN' : 'فا';
+  closeDrawer();
   applyI18n();
   rerender();
 }
@@ -785,7 +786,7 @@ function renderExamResult() {
       let cls = '';
       if (j === q.ans) cls = 'correct';
       else if (j === userA) cls = 'wrong';
-      return `<div class="opt ${cls}"><span class="no">${optLetter(j)}</span>${esc(o)}${j === q.ans ? ' ✓' : ''}</div>`;
+      return `<div class="opt ${cls}"><span class="no">${optLetter(j)}</span>${esc(o)}</div>`;
     }).join('')}
       </div>
       <div style="padding:10px 18px 16px">
@@ -1119,7 +1120,6 @@ function viewAbout() {
     </div>
     <div class="sec-head"><h2>${t('contact_title')}</h2><span class="line"></span></div>
     <div class="cats-grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">
-      <a class="contact-item" href="tel:+989127893644"><span class="ic">📱</span><span>${t('c_phone')}<small dir="ltr">09127893644</small></span></a>
       <a class="contact-item" href="https://t.me/amirmotefaker" target="_blank" rel="noopener"><span class="ic">✈️</span><span>${t('c_tg')}<small dir="ltr">t.me/amirmotefaker</small></span></a>
       <a class="contact-item" href="https://amirmotefaker.ir/" target="_blank" rel="noopener"><span class="ic">🌐</span><span>${t('c_web')}<small dir="ltr">amirmotefaker.ir</small></span></a>
       <a class="contact-item" href="https://github.com/AmirMotefaker/dba-exam-bank" target="_blank" rel="noopener"><span class="ic">⭐</span><span>${t('c_gh')}<small dir="ltr">github.com/AmirMotefaker/dba-exam-bank</small></span></a>

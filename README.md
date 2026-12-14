@@ -130,7 +130,6 @@ Pages روی branch `main` و پوشه root فعال است؛ بعد از هر p
 
 ## 📮 تماس
 
-- 📱 موبایل: 09127893644
 - ✈️ تلگرام: [t.me/amirmotefaker](https://t.me/amirmotefaker)
 - 🌐 وب‌سایت: [amirmotefaker.ir](https://amirmotefaker.ir/)
 - ⭐ گیت‌هاب: [AmirMotefaker](https://github.com/AmirMotefaker)

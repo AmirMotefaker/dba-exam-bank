@@ -97,7 +97,7 @@ h1,h2,h3,h4{line-height:1.6; letter-spacing:-.1px}
 .drawer-overlay.open{opacity:1; pointer-events:auto}
 .drawer{
   position:fixed; top:0; bottom:0; inset-inline-start:0; width:min(320px,86vw);
-  background:var(--card); z-index:201; transform:translateX(105%);
+  background:var(--card); z-index:201; transform:translateX(-105%);
   transition:transform .28s cubic-bezier(.2,.8,.2,1); display:flex; flex-direction:column;
   border-inline-end:1px solid var(--line);
 }
