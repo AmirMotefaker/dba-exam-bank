@@ -5,7 +5,10 @@
 Each question on the category pages is real bank content: the MCQs list all four options with the correct answer marked, plus an explanation; essay questions include a full suggested answer.
 
 ## Main app
-- [Home — online exam app (index.html)](https://amirmotefaker.github.io/dba-exam-bank/): bilingual FA/EN single-page app: category browsing, MCQ exams with auto scoring, essay flashcard review, full-text search, user question upload (txt/PDF/Word/image with Persian OCR) with automatic duplicate checking.
+- [Home — online exam app (index.html)](https://amirmotefaker.github.io/dba-exam-bank/): bilingual FA/EN app home with stats, features and featured categories.
+- [All categories (cats.html)](https://amirmotefaker.github.io/dba-exam-bank/cats.html): grid of all 21 specialized categories.
+- [Online exam (exam.html)](https://amirmotefaker.github.io/dba-exam-bank/exam.html): interactive MCQ exam with auto scoring and essay-review mode (5–50 questions, no registration).
+- [About & contact (about.html)](https://amirmotefaker.github.io/dba-exam-bank/about.html): sources and contact information.
 
 ## Question pages by category (21)
 - [رهبری سازمانی — Organizational Leadership](https://amirmotefaker.github.io/dba-exam-bank/leadership.html): 87 MCQ + 55 essay questions with answers, explanations and FAQs.
