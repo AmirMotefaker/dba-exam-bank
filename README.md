@@ -1,12 +1,12 @@
 # 🎓 بانک سوالات آزمون DBA | DBA Exam Bank
 
-<p align="center"><img src="https://img.shields.io/badge/سوالات-۳۰۱۴-indigo" alt="questions"> <img src="https://img.shields.io/badge/دسته‌ها-۲۱-blue" alt="cats"> <img src="https://img.shields.io/badge/زبان-فارسی_و_انگلیسی-success" alt="bilingual"> <img src="https://img.shields.io/badge/آزمون_آنلاین-رایگان-orange" alt="free"></p>
+<p align="center"><img src="https://img.shields.io/badge/سوالات-۵۰۰۰-indigo" alt="questions"> <img src="https://img.shields.io/badge/دسته‌ها-۲۱-blue" alt="cats"> <img src="https://img.shields.io/badge/زبان-فارسی_و_انگلیسی-success" alt="bilingual"> <img src="https://img.shields.io/badge/آزمون_آنلاین-رایگان-orange" alt="free"></p>
 
-**🇮🇷 فارسی:** بیش از **۳۰۰۰ سوال** چهارگزینه‌ای و تشریحی برای آمادگی آزمون **دکتری مدیریت کسب‌وکار (DBA)** در **۲۱ دسته تخصصی** — با آزمون آنلاین تعاملی رایگان، پاسخ صحیح و توضیح، رابط کاربری دو زبانه، بارگذاری سوال توسط کاربران و بررسی تکراری خودکار.
+**🇮🇷 فارسی:** بیش از **۵۰۰۰ سوال** چهارگزینه‌ای و تشریحی برای آمادگی آزمون **دکتری مدیریت کسب‌وکار (DBA)** در **۲۱ دسته تخصصی** — با آزمون آنلاین تعاملی رایگان، پاسخ صحیح و توضیح، رابط کاربری دو زبانه، بارگذاری سوال توسط کاربران و بررسی تکراری خودکار.
 
-**🇬🇧 English:** A free, bilingual (Persian/English) question bank for the **Doctor of Business Administration (DBA)** entrance exam: **3,014 MCQ & essay questions** in **21 specialized categories** (leadership, negotiation, PMBOK 7, PRINCE2, OKR, futures studies, HR, business law…), each with the correct answer and explanation, plus a **free auto-scored online exam** — no registration needed.
+**🇬🇧 English:** A free, bilingual (Persian/English) question bank for the **Doctor of Business Administration (DBA)** entrance exam: **5,000 MCQ & essay questions** in **21 specialized categories** (leadership, negotiation, PMBOK 7, PRINCE2, OKR, futures studies, HR, business law…), each with the correct answer and explanation, plus a **free auto-scored online exam** — no registration needed.
 
-**🌐 سایت آنلاین / Live site:** https://amirmotefaker.github.io/dba-exam-bank/
+**🌐 سایت آنلاین / Live site:** https://amirmotefaker.github.io/dbaexam/
 
 ---
 
@@ -33,27 +33,27 @@
 
 | # | دسته | صفحه |
 |---|---|---|
-| ۱ | 👑 رهبری سازمانی | [leadership.html](https://amirmotefaker.github.io/dba-exam-bank/leadership.html) |
-| ۲ | 🧠 مدیریت رفتار سازمانی | [organizational-behavior.html](https://amirmotefaker.github.io/dba-exam-bank/organizational-behavior.html) |
-| ۳ | 🔄 تفکر سیستمی | [systems-thinking.html](https://amirmotefaker.github.io/dba-exam-bank/systems-thinking.html) |
-| ۴ | 🤝 اصول و فنون مذاکره | [negotiation.html](https://amirmotefaker.github.io/dba-exam-bank/negotiation.html) |
-| ۵ | 💰 سرمایه‌گذاری برای مدیران | [investment-for-managers.html](https://amirmotefaker.github.io/dba-exam-bank/investment-for-managers.html) |
-| ۶ | 📋 PMBOK7 | [pmbok7.html](https://amirmotefaker.github.io/dba-exam-bank/pmbok7.html) |
-| ۷ | ⚖️ حقوق کسب‌وکار | [business-law.html](https://amirmotefaker.github.io/dba-exam-bank/business-law.html) |
-| ۸ | 🧩 مدل‌های کسب‌وکار | [business-models.html](https://amirmotefaker.github.io/dba-exam-bank/business-models.html) |
-| ۹ | 📊 هوش مالی و قیمت‌گذاری | [financial-intelligence-pricing.html](https://amirmotefaker.github.io/dba-exam-bank/financial-intelligence-pricing.html) |
-| ۱۰ | 👥 مدیریت منابع انسانی | [human-resource-management.html](https://amirmotefaker.github.io/dba-exam-bank/human-resource-management.html) |
-| ۱۱ | 🎯 مهارت‌های تصمیم‌گیری | [decision-making-problem-solving.html](https://amirmotefaker.github.io/dba-exam-bank/decision-making-problem-solving.html) |
-| ۱۲ | 💻 تحول دیجیتال | [digital-transformation.html](https://amirmotefaker.github.io/dba-exam-bank/digital-transformation.html) |
-| ۱۳ | 🌱 برنامه‌ریزی توسعه فردی | [personal-development.html](https://amirmotefaker.github.io/dba-exam-bank/personal-development.html) |
-| ۱۴ | 💡 خلاقیت و نوآوری | [creativity-innovation.html](https://amirmotefaker.github.io/dba-exam-bank/creativity-innovation.html) |
-| ۱۵ | 📐 PRINCE2 | [prince2.html](https://amirmotefaker.github.io/dba-exam-bank/prince2.html) |
-| ۱۶ | 🤲 منابع انسانی مدل اورلیش | [hr-ulrich-model.html](https://amirmotefaker.github.io/dba-exam-bank/hr-ulrich-model.html) |
-| ۱۷ | ⚠️ آینده‌پژوهی و مدیریت ریسک | [futures-studies-risk-management.html](https://amirmotefaker.github.io/dba-exam-bank/futures-studies-risk-management.html) |
-| ۱۸ | 🌍 همکاری‌های بین‌المللی | [international-collaborations.html](https://amirmotefaker.github.io/dba-exam-bank/international-collaborations.html) |
-| ۱۹ | 📈 تنظیم بودجه OKR | [okr-budgeting.html](https://amirmotefaker.github.io/dba-exam-bank/okr-budgeting.html) |
-| ۲۰ | ✉️ راهنمای مکاتبات اداری | [official-correspondence.html](https://amirmotefaker.github.io/dba-exam-bank/official-correspondence.html) |
-| ۲۱ | 🔭 آینده‌پژوهی | [futures-studies.html](https://amirmotefaker.github.io/dba-exam-bank/futures-studies.html) |
+| ۱ | 👑 رهبری سازمانی | [leadership.html](https://amirmotefaker.github.io/dbaexam/leadership.html) |
+| ۲ | 🧠 مدیریت رفتار سازمانی | [organizational-behavior.html](https://amirmotefaker.github.io/dbaexam/organizational-behavior.html) |
+| ۳ | 🔄 تفکر سیستمی | [systems-thinking.html](https://amirmotefaker.github.io/dbaexam/systems-thinking.html) |
+| ۴ | 🤝 اصول و فنون مذاکره | [negotiation.html](https://amirmotefaker.github.io/dbaexam/negotiation.html) |
+| ۵ | 💰 سرمایه‌گذاری برای مدیران | [investment-for-managers.html](https://amirmotefaker.github.io/dbaexam/investment-for-managers.html) |
+| ۶ | 📋 PMBOK7 | [pmbok7.html](https://amirmotefaker.github.io/dbaexam/pmbok7.html) |
+| ۷ | ⚖️ حقوق کسب‌وکار | [business-law.html](https://amirmotefaker.github.io/dbaexam/business-law.html) |
+| ۸ | 🧩 مدل‌های کسب‌وکار | [business-models.html](https://amirmotefaker.github.io/dbaexam/business-models.html) |
+| ۹ | 📊 هوش مالی و قیمت‌گذاری | [financial-intelligence-pricing.html](https://amirmotefaker.github.io/dbaexam/financial-intelligence-pricing.html) |
+| ۱۰ | 👥 مدیریت منابع انسانی | [human-resource-management.html](https://amirmotefaker.github.io/dbaexam/human-resource-management.html) |
+| ۱۱ | 🎯 مهارت‌های تصمیم‌گیری | [decision-making-problem-solving.html](https://amirmotefaker.github.io/dbaexam/decision-making-problem-solving.html) |
+| ۱۲ | 💻 تحول دیجیتال | [digital-transformation.html](https://amirmotefaker.github.io/dbaexam/digital-transformation.html) |
+| ۱۳ | 🌱 برنامه‌ریزی توسعه فردی | [personal-development.html](https://amirmotefaker.github.io/dbaexam/personal-development.html) |
+| ۱۴ | 💡 خلاقیت و نوآوری | [creativity-innovation.html](https://amirmotefaker.github.io/dbaexam/creativity-innovation.html) |
+| ۱۵ | 📐 PRINCE2 | [prince2.html](https://amirmotefaker.github.io/dbaexam/prince2.html) |
+| ۱۶ | 🤲 منابع انسانی مدل اورلیش | [hr-ulrich-model.html](https://amirmotefaker.github.io/dbaexam/hr-ulrich-model.html) |
+| ۱۷ | ⚠️ آینده‌پژوهی و مدیریت ریسک | [futures-studies-risk-management.html](https://amirmotefaker.github.io/dbaexam/futures-studies-risk-management.html) |
+| ۱۸ | 🌍 همکاری‌های بین‌المللی | [international-collaborations.html](https://amirmotefaker.github.io/dbaexam/international-collaborations.html) |
+| ۱۹ | 📈 تنظیم بودجه OKR | [okr-budgeting.html](https://amirmotefaker.github.io/dbaexam/okr-budgeting.html) |
+| ۲۰ | ✉️ راهنمای مکاتبات اداری | [official-correspondence.html](https://amirmotefaker.github.io/dbaexam/official-correspondence.html) |
+| ۲۱ | 🔭 آینده‌پژوهی | [futures-studies.html](https://amirmotefaker.github.io/dbaexam/futures-studies.html) |
 
 ## 🤖 SEO & GEO (بهینه‌سازی برای موتورهای جستجو و هوش مصنوعی)
 
@@ -91,7 +91,7 @@ scripts/
 ├── build_app.py         ← ساخت نهایی وب‌اپ (ادغام سوالات تکمیلی + قالب + JSON-LD)
 ├── data_*.py            ← داده‌های اولیه (مذاکره، استراتژی، HR و…)
 ├── cat01..cat21.py      ← سوالات هر دسته
-├── extra_a..s.py        ← سوالات تکمیلی (رساندن مجموع به ۳۰۱۴)
+├── extra_a..s.py        ← سوالات تکمیلی (رساندن مجموع به ۵۰۰۰)
 ├── validate_extra.py    ← اعتبارسنجی ساختار + بررسی تکراری
 ├── publish_github.py / publish_seo.py ← انتشار با Contents/Trees API
 ├── seo/                 ← build_seo.py (صفحات دسته) + make_graphics.py (og-image)
@@ -130,7 +130,7 @@ Pages روی branch `main` و پوشه root فعال است؛ بعد از هر p
 
 ## 📱 اپلیکیشن اندروید
 
-نسخه اندروید اپ (WebView با محتوای کامل آفلاین) در پوشه `android-app/` نگهداری می‌شود — پکیج `ir.amirmotefaker.dbaexambank`، minSdk 21 / targetSdk 34، فقط دسترسی اینترنت. سورس و دستور ساخت: [`android-app/README.md`](android-app/README.md). فایل نصبی در بخش [Releases](https://github.com/AmirMotefaker/dba-exam-bank/releases) موجود است.
+نسخه اندروید اپ (WebView با محتوای کامل آفلاین) در پوشه `android-app/` نگهداری می‌شود — پکیج `ir.amirmotefaker.dbaexambank`، minSdk 21 / targetSdk 34، فقط دسترسی اینترنت. سورس و دستور ساخت: [`android-app/README.md`](android-app/README.md). فایل نصبی در بخش [Releases](https://github.com/AmirMotefaker/dbaexam/releases) موجود است.
 
 ## 📮 تماس
 

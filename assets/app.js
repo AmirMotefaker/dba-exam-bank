@@ -12,7 +12,6 @@ try { LANG = localStorage.getItem('dba-lang') || 'fa'; } catch (e) { }
 const EN_CATS = (window.DBA_META && window.DBA_META.cats || []).map(c => c.en);
 const I18N = {
   fa: {
-    brand_sub: '۳۰۰۰+ سوال · ۲۱ دسته · آزمون آنلاین',
     nav_home: '🏠 خانه', nav_cats: '🗂 دسته‌بندی‌ها', nav_exam: '📝 آزمون',
     nav_search: '🔍 جستجو', nav_upload: '⬆️ بارگذاری سوال', nav_about: 'ℹ️ درباره/تماس',
     drawer_title: 'بانک سوالات آزمون DBA',
@@ -20,7 +19,7 @@ const I18N = {
     dr_search: '🔍 جستجو', dr_upload: '⬆️ بارگذاری سوال', dr_my: '📥 سوالات من', dr_about: 'ℹ️ درباره و تماس',
     drawer_sec: 'دسته‌بندی‌ها',
     bn_home: 'خانه', bn_cats: 'دسته‌ها', bn_exam: 'آزمون', bn_search: 'جستجو', bn_upload: 'بارگذاری',
-    foot_about: 'مجموعه‌ای تخصصی برای داوطلبان آزمون DBA (دکتری مدیریت کسب‌وکار): بیش از ۳۰۰۰ سوال چهارگزینه‌ای و تشریحی در ۲۱ دسته، همراه با پاسخ صحیح و توضیح، آزمون آنلاین تعاملی و امکان بارگذاری سوال توسط کاربران.',
+    foot_about: 'مجموعه‌ای تخصصی برای داوطلبان آزمون DBA (دکتری مدیریت کسب‌وکار): ۵۰۰۰ سوال چهارگزینه‌ای و تشریحی در ۲۱ دسته، همراه با پاسخ صحیح و توضیح، آزمون آنلاین تعاملی و امکان بارگذاری سوال توسط کاربران.',
     foot_quick: 'دسترسی سریع', fl_home: '🏠 صفحه اصلی', fl_cats: '🗂 دسته‌بندی‌ها',
     fl_exam: '📝 آزمون آنلاین', fl_search: '🔍 جستجو در سوالات', fl_upload: '⬆️ بارگذاری سوال جدید', fl_my: '📥 سوالات من',
     foot_pop: 'دسته‌های پرطرفدار', foot_contact: 'راه‌های ارتباطی',
@@ -33,7 +32,7 @@ const I18N = {
     show_answer: 'نمایش پاسخ صحیح', answer_is: 'پاسخ: گزینه', explanation: 'توضیح:',
     show_essay_answer: 'نمایش پاسخ تشریحی', del_q: '🗑 حذف این سوال', deleted_toast: 'سوال حذف شد',
     hero_h1: '🎯 بانک سوالات آزمون DBA',
-    hero_sub: 'بیش از ۳۰۰۰ سوال چهارگزینه‌ای و تشریحی در ۲۱ دسته تخصصی — با آزمون آنلاین تعاملی، پاسخ‌های دقیق و توضیح؛ از رهبری و مذاکره تا PMBOK7، PRINCE2، OKR و آینده‌پژوهی',
+    hero_sub: '۵۰۰۰ سوال چهارگزینه‌ای و تشریحی در ۲۱ دسته تخصصی — با آزمون آنلاین تعاملی، پاسخ‌های دقیق و توضیح؛ از رهبری و مذاکره تا PMBOK7، PRINCE2، OKR و آینده‌پژوهی',
     cta_start: '📝 شروع آزمون', cta_browse: '🗂 مرور دسته‌ها', cta_upload: '⬆️ بارگذاری سوال',
     st_q: 'سوال', st_mcq: 'چهارگزینه‌ای', st_essay: 'تشریحی', st_cat: 'دسته‌بندی',
     feat_title: '✨ امکانات', feat_all: 'همه دسته‌ها ←', featured_title: '🔥 دسته‌های منتخب',
@@ -97,7 +96,6 @@ const I18N = {
     fa_note: 'ℹ️ Note: Questions, options and explanations are in Persian — the interface is bilingual.'
   },
   en: {
-    brand_sub: '3000+ questions · 21 categories · online exam',
     nav_home: '🏠 Home', nav_cats: '🗂 Categories', nav_exam: '📝 Exam',
     nav_search: '🔍 Search', nav_upload: '⬆️ Upload', nav_about: 'ℹ️ About/Contact',
     drawer_title: 'DBA Exam Bank',
@@ -105,7 +103,7 @@ const I18N = {
     dr_search: '🔍 Search', dr_upload: '⬆️ Upload questions', dr_my: '📥 My questions', dr_about: 'ℹ️ About & Contact',
     drawer_sec: 'CATEGORIES',
     bn_home: 'Home', bn_cats: 'Cats', bn_exam: 'Exam', bn_search: 'Search', bn_upload: 'Upload',
-    foot_about: 'A specialized collection for DBA (Doctor of Business Administration) candidates: over 3,000 MCQ and essay questions in 21 categories, with correct answers and explanations, an interactive online exam, and user question uploads.',
+    foot_about: 'A specialized collection for DBA (Doctor of Business Administration) candidates: over 5,000 MCQ and essay questions in 21 categories, with correct answers and explanations, an interactive online exam, and user question uploads.',
     foot_quick: 'Quick links', fl_home: '🏠 Home', fl_cats: '🗂 Categories',
     fl_exam: '📝 Online exam', fl_search: '🔍 Search questions', fl_upload: '⬆️ Upload a question', fl_my: '📥 My questions',
     foot_pop: 'Popular categories', foot_contact: 'Contact',
@@ -118,7 +116,7 @@ const I18N = {
     show_answer: 'Show correct answer', answer_is: 'Answer: option', explanation: 'Explanation:',
     show_essay_answer: 'Show sample answer', del_q: '🗑 Delete this question', deleted_toast: 'Question deleted',
     hero_h1: '🎯 DBA Exam Bank',
-    hero_sub: 'Over 3,000 MCQ & essay questions in 21 specialized categories — with an interactive online exam, accurate answers and explanations; from leadership and negotiation to PMBOK7, PRINCE2, OKR and futures studies',
+    hero_sub: 'Over 5,000 MCQ & essay questions in 21 specialized categories — with an interactive online exam, accurate answers and explanations; from leadership and negotiation to PMBOK7, PRINCE2, OKR and futures studies',
     cta_start: '📝 Start exam', cta_browse: '🗂 Browse categories', cta_upload: '⬆️ Upload question',
     st_q: 'Questions', st_mcq: 'MCQ', st_essay: 'Essay', st_cat: 'Categories',
     feat_title: '✨ Features', feat_all: 'All categories ←', featured_title: '🔥 Featured categories',
@@ -1072,7 +1070,7 @@ async function processExtractedText(text, source, catId) {
       return `— تشریحی: ${r.item.q}\nپاسخ: ${r.item.a || '—'}`;
     }).join('\n\n');
     const body = `سلام، می‌خواهم سوالات زیر را به بانک سوالات آزمون DBA اضافه کنید.\nمنبع فایل: ${source}\nدسته پیشنهادی: ${catLabel}\n\n${lines}`;
-    const url = 'https://github.com/AmirMotefaker/dba-exam-bank/issues/new?title=' + encodeURIComponent('ارسال سوال جدید از طریق سایت') + '&body=' + encodeURIComponent(body.slice(0, 7000));
+    const url = 'https://github.com/AmirMotefaker/dbaexam/issues/new?title=' + encodeURIComponent('ارسال سوال جدید از طریق سایت') + '&body=' + encodeURIComponent(body.slice(0, 7000));
     window.open(url, '_blank');
   });
 }
@@ -1122,7 +1120,7 @@ function viewAbout() {
     <div class="cats-grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">
       <a class="contact-item" href="https://t.me/amirmotefaker" target="_blank" rel="noopener"><span class="ic">✈️</span><span>${t('c_tg')}<small dir="ltr">t.me/amirmotefaker</small></span></a>
       <a class="contact-item" href="https://amirmotefaker.ir/" target="_blank" rel="noopener"><span class="ic">🌐</span><span>${t('c_web')}<small dir="ltr">amirmotefaker.ir</small></span></a>
-      <a class="contact-item" href="https://github.com/AmirMotefaker/dba-exam-bank" target="_blank" rel="noopener"><span class="ic">⭐</span><span>${t('c_gh')}<small dir="ltr">github.com/AmirMotefaker/dba-exam-bank</small></span></a>
+      <a class="contact-item" href="https://github.com/AmirMotefaker/dbaexam" target="_blank" rel="noopener"><span class="ic">⭐</span><span>${t('c_gh')}<small dir="ltr">github.com/AmirMotefaker/dbaexam</small></span></a>
     </div>
   </div>`;
 }
