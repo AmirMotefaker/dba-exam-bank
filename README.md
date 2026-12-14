@@ -128,6 +128,10 @@ python3 scripts/publish_seo.py /path/to/token.txt
 
 Pages روی branch `main` و پوشه root فعال است؛ بعد از هر push به‌صورت خودکار به‌روز می‌شود.
 
+## 📱 اپلیکیشن اندروید
+
+نسخه اندروید اپ (WebView با محتوای کامل آفلاین) در پوشه `android-app/` نگهداری می‌شود — پکیج `ir.amirmotefaker.dbaexambank`، minSdk 21 / targetSdk 34، فقط دسترسی اینترنت. سورس و دستور ساخت: [`android-app/README.md`](android-app/README.md). فایل نصبی در بخش [Releases](https://github.com/AmirMotefaker/dba-exam-bank/releases) موجود است.
+
 ## 📮 تماس
 
 - ✈️ تلگرام: [t.me/amirmotefaker](https://t.me/amirmotefaker)
