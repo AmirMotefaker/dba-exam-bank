@@ -26,4 +26,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://amirmotefaker.github.io/dba-exam-bank/sitemap.xml
+Sitemap: https://dbaexam.github.io/sitemap.xml
