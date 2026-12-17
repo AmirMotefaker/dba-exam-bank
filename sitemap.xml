@@ -2,7 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://dbaexam.github.io/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://dbaexam.github.io/cats.html</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://dbaexam.github.io/about.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://dbaexam.github.io/dba.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dbaexam.github.io/contact.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://dbaexam.github.io/about.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://dbaexam.github.io/leadership.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://dbaexam.github.io/organizational-behavior.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://dbaexam.github.io/systems-thinking.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>

@@ -91,6 +91,19 @@ const I18N = {
     about_p2: 'سوالات تشریحی مذاکره از نمونه سوالات کلاس مذاکره دانشجویان DBA دانشکده مدیریت دانشگاه تهران (استاد دکتر مزیار میر) است؛ سوالات چهارگزینه‌ای منابع انسانی از نمونه سوالات رایگان ایران‌عرضه؛ بقیه سوالات بر اساس متون مرجع (کوتر، پورتر، کاتلر، سنگه، اورلیش، PMBOK و PRINCE2 رسمی، دوئر و…) تدوین شده‌اند.',
     about_notice: '🗳 می‌توانید با دکمه «بارگذاری سوال»، سوالات خود را (با عکس، PDF، Word یا متن) بفرستید؛ پس از بررسی تکراری بودن، به بانک اضافه خواهند شد.',
     about_link_contact: 'برای ارتباط مستقیم، پیشنهاد سوال یا گزارش خطا به صفحه «تماس با ما» بروید ←',
+    about_link_dba: 'راهنمای صفر تا صد DBA ←',
+    about_hero_t: 'مسیر قبولی DBA، ساده و مطمئن',
+    about_hero_p: 'بانکی آزاد و در دسترس از سوالات آزمون دکتری مدیریت کسب‌وکار (DBA) — ساخته‌شده برای داوطلبانی که می‌خواهند با تمرین واقعی آماده شوند؛ نه صرفاً خواندن.',
+    about_st_q: 'سوال', about_st_c: 'دسته تخصصی', about_st_f: 'رایگان', about_st_d: 'روز در هفته به‌روزرسانی',
+    about_m1_t: 'تمرین‌محور', about_m1_p: 'آزمون آنلاین تعاملی با نمره‌دهی خودکار؛ پاسخ و توضیح هر سوال در پایان آزمون',
+    about_m2_t: 'بر پایه منابع معتبر', about_m2_p: 'سوالات بر اساس متون مرجع (کوتر، پورتر، کاتلر، سنگه، اورلیش، PMBOK و PRINCE2 و…) تدوین شده‌اند',
+    about_m3_t: 'آفلاین‌پسند', about_m3_p: 'طراحی سبک و ریسپانسیو با حالت شب — در هر شرایطی و روی هر دستگاهی قابل مطالعه',
+    about_m4_t: 'مشارکت داوطلب‌ها', about_m4_p: 'هر کس می‌تواند سوال بفرستد؛ بررسی تکراری خودکار قبل از انتشار انجام می‌شود',
+    about_j_title: 'مسیر ما چطور شکل گرفت؟',
+    about_j1_t: 'گردآوری منابع', about_j1_p: 'بررسی متون مرجع و نمونه سوالات معتبر حوزه DBA و انتخاب ۲۱ حوزه تخصصی',
+    about_j2_t: 'تدوین و راستی‌آزمایی', about_j2_p: 'تدوین ۵۰۰۰ سوال تستی و تشریحی با پاسخ پیشنهادی و توضیح',
+    about_j3_t: 'ساخت پلتفرم', about_j3_p: 'ساخت وب‌سایت و اپ اندروید با آزمون آنلاین، جستجو و حالت شب — کاملاً رایگان',
+    about_j4_t: 'رشد مشارکتی', about_j4_p: 'امکان بارگذاری سوال توسط داوطلبان و به‌روزرسانی مستمر بانک',
     /* ---------- صفحه تماس با ما ---------- */
     contact_hero_t: '📞 تماس با ما',
     contact_hero_p: 'برای پیشنهاد سوال جدید، گزارش خطا، همکاری یا هر سوال دیگری — از هر راهی که راحت‌تر هستید با ما در ارتباط باشید؛ معمولاً سریع پاسخ می‌دهیم.',
@@ -103,6 +116,42 @@ const I18N = {
     ct_pc: 'کد پستی: ۳۴۱۴۷۴۹۲۲۲',
     ct_map_g: 'مشاهده روی Google Maps', ct_map_o: 'مشاهده روی OpenStreetMap',
     contact_soc_t: 'ما را دنبال کنید',
+    /* ---------- راهنمای صفر تا صد DBA ---------- */
+    nav_dba: '🎓 DBA', dr_dba: '🎓 راهنمای DBA', fl_dba: '🎓 راهنمای DBA',
+    dba_hero_t: '🎓 DBA چیست؟ صفر تا صد دکتری مدیریت کسب‌وکار',
+    dba_hero_p: 'Doctor of Business Administration — دکتری حرفه‌ای مدیریت کسب‌وکار برای مدیران و رهبرانی که می‌خواهند مسائل واقعی سازمان خود را با پژوهش کاربردی حل کنند.',
+    dba_chip1: 'پژوهش کاربردی', dba_chip2: 'برای مدیران شاغل', dba_chip3: '۳ تا ۵ سال',
+    dba_steps_t: '🗺 مسیر صفر تا صد DBA',
+    dba_s1_t: 'شناخت مسیر', dba_s1_p: 'درک تفاوت DBA با PhD و MBA و تعیین هدف حرفه‌ای',
+    dba_s2_t: 'شرایط و آزمون', dba_s2_p: 'برآوردن پیش‌نیازها (مدرک کارشناسی ارشد/MBA)، آزمون ورودی و مصاحبه',
+    dba_s3_t: 'دوره‌های نظری', dba_s3_p: 'گذراندن دروس روش پژوهش و دروس تخصصی ترم‌های اول',
+    dba_s4_t: 'آزمون جامع', dba_s4_p: 'قبولی در امتحان جامع (Comprehensive) پیش از شروع رساله',
+    dba_s5_t: 'رساله کاربردی', dba_s5_p: 'پژوهش روی یک مسئله واقعی کسب‌وکار و دفاع نهایی',
+    dba_s6_t: 'دکتری DBA', dba_s6_p: 'اخذ مدرک و به‌کارگیری نتایج در سازمان و صنعت',
+    dba_what_t: '💡 DBA دقیقاً چیست؟',
+    dba_what_p1: 'DBA بالاترین مدرک حرفه‌ای مدیریت کسب‌وکار است که بر «پژوهش کاربردی» (Applied Research) تمرکز دارد؛ داوطلب یک مسئله واقعی از صنعت یا سازمان خود را انتخاب می‌کند و با روش‌های علمی، راه‌حل قابل اجرا برای آن ارائه می‌دهد.',
+    dba_what_p2: 'برخلاف PhD که بر تولید نظریه و پژوهش بنیادی متمرکز است، DBA پلی است بین دانش مدیریت و عمل اجرایی — به همین دلیل گزینه اصلی مدیران ارشد و رهبران سازمانی محسوب می‌شود.',
+    dba_scope_t: 'محدوده محتوای دروس DBA (تقریبی)',
+    dba_sc1: 'مدیریت و رهبری', dba_sc2: 'روش پژوهش و تحلیل داده', dba_sc3: 'حوزه‌های تخصصی انتخابی',
+    dba_diff_t: '⚖️ تفاوت DBA با PhD و MBA',
+    dba_cmp_a: 'DBA', dba_cmp_b: 'PhD مدیریت',
+    dba_cmp1: 'پژوهش کاربردی روی مسئله واقعی', dba_cmp1b: 'پژوهش بنیادی و تولید نظریه',
+    dba_cmp2: 'معمولاً مدیران با تجربه (۱۰+ سال)', dba_cmp2b: 'عمدتاً داوطلبان جوان در مسیر دانشگاهی',
+    dba_cmp3: 'تمرکز روی حل مسئله سازمان', dba_cmp3b: 'تمرکز کامل بر رساله نظری',
+    dba_cmp4: 'مسیر شغلی: رهبری ارشد و مشاوره', dba_cmp4b: 'مسیر شغلی: عضویت هیئت‌علمی',
+    dba_chart_t: '📊 پرکاربردترین حوزه‌های رساله DBA (تقریبی)',
+    dba_chart_p: 'سهم تقریبی موضوعات رساله در برنامه‌های DBA دنیا — رهبری و رفتار سازمانی پیشتاز است.',
+    dba_ch1: 'رهبری و رفتار سازمانی', dba_ch2: 'راهبرد و تحول دیجیتال', dba_ch3: 'کارآفرینی و نوآوری',
+    dba_ch4: 'مالی و تحلیل داده', dba_ch5: 'بازاریابی و رفتار مصرف‌کننده',
+    dba_refs_t: '🌍 ریفرنس‌های جهانی',
+    dba_refs_p: 'منابع معتبر بین‌المللی برای بررسی عمیق‌تر دوره‌های DBA و رتبه‌بندی برنامه‌ها.',
+    dba_r1_t: 'Harvard Business Review', dba_r1_p: 'مقالات و تحلیل‌های مدیریت؛ مرجع تمرین تفکر مدیریتی سطح DBA', dba_r1_u: 'https://hbr.org/',
+    dba_r2_t: 'AACSB', dba_r2_p: 'نهاد اعتباربخشی بین‌المللی دانشکده‌های مدیریت؛ استاندارد کیفیت برنامه‌های DBA', dba_r2_u: 'https://www.aacsb.edu/',
+    dba_r3_t: 'QS Rankings', dba_r3_p: 'رتبه‌بندی جهانی دانشکده‌های مدیریت و برنامه‌های دکتری', dba_r3_u: 'https://www.topuniversities.com/',
+    dba_r4_t: 'DBA Council / ACBSP', dba_r4_p: 'شورای برنامه‌های دکتری مدیریت و نهادهای اعتباربخشی حرفه‌ای', dba_r4_u: 'https://www.acbsp.org/',
+    dba_cta_t: '🚀 آماده‌ای شروع کنی؟',
+    dba_cta_p: 'با بانک ۵۰۰۰ سوال ما خودت را برای آزمون‌های DBA آماده کن — رایگان و بدون ثبت‌نام.',
+    dba_cta_b1: '📝 شروع آزمون', dba_cta_b2: '🗂 مرور دسته‌ها',
     fa_note: 'ℹ️ Note: Questions, options and explanations are in Persian — the interface is bilingual.'
   },
   en: {
@@ -185,6 +234,19 @@ const I18N = {
     about_p2: 'The negotiation essay questions come from the negotiation class of DBA students at the University of Tehran Faculty of Management (Prof. Maziar Mir); the HR MCQs come from free sample questions of IranArzeh; the rest were compiled from reference works (Drucker, Porter, Kotler, Senge, Ulrich, official PMBOK & PRINCE2, Dweer, etc.). Questions themselves are in Persian.',
     about_notice: '🗳 You can send your own questions (image, PDF, Word or text) via the “Upload” button; after a duplicate check they will be added to the bank.',
     about_link_contact: 'For direct contact, question suggestions or error reports, visit the “Contact us” page ←',
+    about_link_dba: 'The zero-to-one-hundred DBA guide ←',
+    about_hero_t: 'A clear, confident path to the DBA exam',
+    about_hero_p: 'A free, open question bank for the Doctor of Business Administration (DBA) exam — built for candidates who prepare through real practice, not just reading.',
+    about_st_q: 'Questions', about_st_c: 'Categories', about_st_f: 'Free', about_st_d: 'days a week updated',
+    about_m1_t: 'Practice-first', about_m1_p: 'Interactive online exam with automatic scoring; the answer and explanation of every question is revealed at the end',
+    about_m2_t: 'Reference-based', about_m2_p: 'Questions compiled from reference works (Drucker, Porter, Kotler, Senge, Ulrich, PMBOK & PRINCE2, etc.)',
+    about_m3_t: 'Offline-friendly', about_m3_p: 'Lightweight, responsive design with dark mode — study anywhere, on any device',
+    about_m4_t: 'Community-driven', about_m4_p: 'Anyone can submit questions; an automatic duplicate check runs before publication',
+    about_j_title: 'How the project grew',
+    about_j1_t: 'Collecting sources', about_j1_p: 'Reviewing reference texts and sample DBA questions, selecting 21 specialized areas',
+    about_j2_t: 'Compiling & verifying', about_j2_p: 'Writing 5,000 MCQ and essay questions with suggested answers and explanations',
+    about_j3_t: 'Building the platform', about_j3_p: 'Building the website and Android app with online exam, search and dark mode — entirely free',
+    about_j4_t: 'Community growth', about_j4_p: 'Candidate-submitted questions and continuous bank updates',
     /* ---------- Contact page ---------- */
     contact_hero_t: '📞 Contact us',
     contact_hero_p: 'For new question suggestions, error reports, collaboration or anything else — reach us through whichever channel you prefer; we usually reply quickly.',
@@ -197,6 +259,42 @@ const I18N = {
     ct_pc: 'Postal code: 3414749222',
     ct_map_g: 'View on Google Maps', ct_map_o: 'View on OpenStreetMap',
     contact_soc_t: 'Follow us',
+    /* ---------- DBA zero-to-one-hundred guide ---------- */
+    nav_dba: '🎓 DBA', dr_dba: '🎓 DBA guide', fl_dba: '🎓 DBA guide',
+    dba_hero_t: '🎓 What is a DBA? The zero-to-one-hundred guide',
+    dba_hero_p: 'Doctor of Business Administration — a professional doctorate for managers and leaders who want to solve real organizational problems through applied research.',
+    dba_chip1: 'Applied research', dba_chip2: 'For working executives', dba_chip3: '3–5 years',
+    dba_steps_t: '🗺 The DBA journey, step by step',
+    dba_s1_t: 'Know the path', dba_s1_p: 'Understanding DBA vs. PhD vs. MBA and defining your career goal',
+    dba_s2_t: 'Requirements & admission', dba_s2_p: 'Meeting prerequisites (Master’s/MBA), entrance exam and interview',
+    dba_s3_t: 'Coursework', dba_s3_p: 'Research methods and specialized courses in the first terms',
+    dba_s4_t: 'Comprehensive exam', dba_s4_p: 'Passing the comprehensive exam before starting the dissertation',
+    dba_s5_t: 'Applied dissertation', dba_s5_p: 'Researching a real business problem and the final defense',
+    dba_s6_t: 'Doctor of DBA', dba_s6_p: 'Earning the degree and applying the findings in industry',
+    dba_what_t: '💡 What exactly is a DBA?',
+    dba_what_p1: 'The DBA is the highest professional degree in business administration, focused on applied research: the candidate picks a real problem from their industry or organization and develops an implementable, evidence-based solution.',
+    dba_what_p2: 'Unlike a PhD, which centers on theory-building and fundamental research, the DBA bridges management science and executive practice — which is why it is the top choice for senior managers and organizational leaders.',
+    dba_scope_t: 'Approximate DBA curriculum scope',
+    dba_sc1: 'Management & leadership', dba_sc2: 'Research methods & analytics', dba_sc3: 'Elective specializations',
+    dba_diff_t: '⚖️ DBA vs. PhD and MBA',
+    dba_cmp_a: 'DBA', dba_cmp_b: 'PhD in Management',
+    dba_cmp1: 'Applied research on a real problem', dba_cmp1b: 'Fundamental research and theory-building',
+    dba_cmp2: 'Typically experienced managers (10+ years)', dba_cmp2b: 'Mostly younger candidates on an academic path',
+    dba_cmp3: 'Focused on solving an organizational problem', dba_cmp3b: 'Fully focused on a theoretical dissertation',
+    dba_cmp4: 'Career path: senior leadership and consulting', dba_cmp4b: 'Career path: faculty positions',
+    dba_chart_t: '📊 Most common DBA dissertation areas (approx.)',
+    dba_chart_p: 'Approximate share of dissertation topics across global DBA programs — leadership and organizational behavior lead.',
+    dba_ch1: 'Leadership & organizational behavior', dba_ch2: 'Strategy & digital transformation', dba_ch3: 'Entrepreneurship & innovation',
+    dba_ch4: 'Finance & analytics', dba_ch5: 'Marketing & consumer behavior',
+    dba_refs_t: '🌍 Global references',
+    dba_refs_p: 'Trusted international sources for a deeper look at DBA programs and rankings.',
+    dba_r1_t: 'Harvard Business Review', dba_r1_p: 'Management articles and analyses; the reference for DBA-level managerial thinking', dba_r1_u: 'https://hbr.org/',
+    dba_r2_t: 'AACSB', dba_r2_p: 'The international accreditation body for business schools; the quality standard for DBA programs', dba_r2_u: 'https://www.aacsb.edu/',
+    dba_r3_t: 'QS Rankings', dba_r3_p: 'Global rankings of business schools and doctoral programs', dba_r3_u: 'https://www.topuniversities.com/',
+    dba_r4_t: 'DBA Council / ACBSP', dba_r4_p: 'The DBA council and professional accreditation bodies', dba_r4_u: 'https://www.acbsp.org/',
+    dba_cta_t: '🚀 Ready to start?',
+    dba_cta_p: 'Prepare for DBA exams with our 5,000-question bank — free and without registration.',
+    dba_cta_b1: '📝 Start an exam', dba_cta_b2: '🗂 Browse categories',
     fa_note: 'ℹ️ Note: Questions, options and explanations are in Persian — the interface is bilingual.'
   }
 };
@@ -1148,11 +1246,51 @@ function viewAbout() {
   <div class="view">
     <div class="sec-head"><h2>${t('about_title')}</h2><span class="line"></span></div>
     ${langNote()}
-    <div class="q-card" style="padding:20px 22px">
+    <div class="about-hero">
+      <div class="about-hero-badge">🎓</div>
+      <h3>${t('about_hero_t')}</h3>
+      <p>${t('about_hero_p')}</p>
+    </div>
+    <div class="about-stats">
+      <div class="about-stat"><b>${num(totalQ)}</b><span>${t('about_st_q')}</span></div>
+      <div class="about-stat"><b>${num(DBM.cats.length)}</b><span>${t('about_st_c')}</span></div>
+      <div class="about-stat"><b>100%</b><span>${t('about_st_f')}</span></div>
+      <div class="about-stat"><b>7</b><span>${t('about_st_d')}</span></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="ac-ic">🎯</div>
+        <h3>${t('about_m1_t')}</h3>
+        <p>${t('about_m1_p')}</p>
+      </div>
+      <div class="about-card">
+        <div class="ac-ic">📚</div>
+        <h3>${t('about_m2_t')}</h3>
+        <p>${t('about_m2_p')}</p>
+      </div>
+      <div class="about-card">
+        <div class="ac-ic">⚡</div>
+        <h3>${t('about_m3_t')}</h3>
+        <p>${t('about_m3_p')}</p>
+      </div>
+      <div class="about-card">
+        <div class="ac-ic">🤝</div>
+        <h3>${t('about_m4_t')}</h3>
+        <p>${t('about_m4_p')}</p>
+      </div>
+    </div>
+    <div class="about-timeline">
+      <h3 class="at-title">${t('about_j_title')}</h3>
+      <div class="at-item"><span class="at-dot"></span><div><b>${t('about_j1_t')}</b><p>${t('about_j1_p')}</p></div></div>
+      <div class="at-item"><span class="at-dot"></span><div><b>${t('about_j2_t')}</b><p>${t('about_j2_p')}</p></div></div>
+      <div class="at-item"><span class="at-dot"></span><div><b>${t('about_j3_t')}</b><p>${t('about_j3_p')}</p></div></div>
+      <div class="at-item"><span class="at-dot"></span><div><b>${t('about_j4_t')}</b><p>${t('about_j4_p')}</p></div></div>
+    </div>
+    <div class="q-card" style="padding:20px 22px; margin-top:18px">
       <p style="margin:0 0 14px">${t('about_p1', { q: num(totalQ), c: num(DBM.cats.length) })}</p>
       <p style="margin:0 0 14px;color:var(--muted);font-size:.88rem">${t('about_p2')}</p>
       <div class="notice">🗳 ${t('about_notice')}</div>
-      <p style="margin:14px 0 0;font-weight:700"><a href="contact.html">${t('about_link_contact')}</a></p>
+      <p style="margin:14px 0 0;font-weight:700"><a href="dba.html">${t('about_link_dba')}</a> · <a href="contact.html">${t('about_link_contact')}</a></p>
     </div>
   </div>`;
 }
@@ -1168,7 +1306,7 @@ const SOCIALS = [
   ['facebook', 'https://facebook.com/amirmotefaker'],
 ];
 const SOCIAL_PATHS = {
-  telegram: ['M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321-.03.575.072.172.066.304.163.418.285a1.9 1.9 0 0 1 .168.233l.024.039c.086.166.158.406.196.68.04.28.03.565.013.776a14.9 14.9 0 0 1-.61 2.79c-.31 1.062-1.06 3.226-1.33 4.024-.13.37-.33.848-.59 1.14-.25.28-.53.41-.81.39a1.3 1.3 0 0 1-.4-.12c-.13-.06-.24-.13-.34-.21l-3.43-2.6c-.16-.12-.19-.34-.07-.5l.51-.66c.11-.14.3-.17.45-.09l1.56.9c.1.06.23.02.28-.09.05-.1.02-.22-.08-.28l-4.6-2.86a.55.55 0 0 0-.55 0l-4.7 2.86c-.1.06-.13.18-.08.28.05.11.18.15.29.09l1.6-.9c.15-.09.34-.05.45.08l.5.65c.12.16.09.38-.07.5l-3.5 2.65c-.1.08-.21.15-.34.21-.12.06-.26.1-.4.12-.28.02-.56-.11-.81-.39-.26-.29-.46-.77-.59-1.14-.27-.8-1.02-2.96-1.33-4.02a14.9 14.9 0 0 1-.61-2.79c-.02-.21-.03-.5.01-.78.04-.27.11-.51.2-.68l.02-.03c.05-.08.1-.16.17-.23.11-.12.25-.22.42-.29.25-.1.47-.07.57-.07.1.02.29.06.5.2.18.12.3.28.38.44l.38.9c.07.16.24.25.41.2l4.65-1.16c.16-.04.33-.04.5 0l4.65 1.16c.17.04.34-.04.41-.2l.38-.9c.08-.16.2-.32.38-.44.21-.14.4-.18.5-.2z', '#229ED9'],
+  telegram: ['M23.91 3.79L20.3 20.84c-.25 1.21-.98 1.5-2 .94l-5.5-4.07-2.66 2.57c-.3.3-.55.56-1.1.56-.72 0-.6-.28-.84-.95L5.8 13.9l-5.16-1.62c-1.12-.35-1.13-1.1.24-1.64l21.05-8.12c1.03-.4 1.82.24 1.58 1.24l-.6.02z'],
   whatsapp: ['M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.966 1.164-.199.199-.397.223-.694.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.247-.595-.494-.545-.694-.545-.199 0-.398-.05-.597-.05-.199 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.188h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.411z', '#25D366'],
   instagram: ['M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3488-1.3845 2.3175-.3046.9534-.4705 2.0112-.5163 3.3133-.0458 1.3025-.0574 1.7194-.052 5.0345.0054 3.3151.0192 3.7315.0753 5.0362.0613 1.302.2695 2.3575.5752 3.3051.3164.9558.7287 1.6326 1.3967 2.2967.664.6609 1.3431 1.0686 2.3056 1.3782.9519.3085 2.0107.4703 3.3129.5143 1.3022.044 1.7194.0548 5.0345.0494 3.3151-.0054 3.7315-.0192 5.0362-.0753 1.302-.0613 2.3575-.2695 3.3051-.5752.9558-.3164 1.6326-.7287 2.2967-1.3967.6609-.664 1.0686-1.3431 1.3782-2.3056.3085-.9519.4703-2.0107.5143-3.3129.044-1.3022.0548-1.7194.0494-5.0345-.0054-3.3151-.0192-3.7315-.0753-5.0362-.0613-1.302-.2695-2.3575-.5752-3.3051-.3164-.9558-.7287-1.6326-1.3967-2.2967-.664-.6609-1.3431-1.0686-2.3056-1.3782-.9519-.3085-2.0107-.4703-3.3129-.5143-1.3022-.044-1.7194-.0548-5.0345-.0494-3.3151.0054-3.7315.0192-5.0362.0753zm-.486 2.1664c1.2484-.0551 1.6342-.0659 4.8559-.0607 3.2217.0052 3.6075.0183 4.8559.0734 1.1474.0541 1.7694.2431 2.1826.4042.5489.2128.9392.4664 1.3488.8755.409.4091.6632.7991.8766 1.3477.1616.413.3508 1.0348.4053 2.1821.0551 1.2484.0659 1.6342.0607 4.8559-.0052 3.2217-.0183 3.6075-.0734 4.8559-.0541 1.1474-.2431 1.7694-.4042 2.1826-.2128.5489-.4664.9392-.8755 1.3488-.4091.409-.7991.6632-1.3477.8766-.413.1616-1.0348.3508-2.1821.4053-1.2484.0551-1.6342.0659-4.8559.0607-3.2217-.0052-3.6075-.0183-4.8559-.0734-1.1474-.0541-1.7694-.2431-2.1826-.4042-.5489-.2128-.9392-.4664-1.3488-.8755-.409-.4091-.6632-.7991-.8766-1.3477-.1616-.413-.3508-1.0348-.4053-2.1821-.0551-1.2484-.0659-1.6342-.0607-4.8559.0052-3.2217.0183-3.6075.0734-4.8559.0541-1.1474.2431-1.7694.4042-2.1826.2128-.5489.4664-.9392.8755-1.3488.4091-.409.7991-.6632 1.3477-.8766.413-.1616 1.0348-.3508 2.1821-.4053zM12 5.8182a6.1818 6.1818 0 1 0 0 12.3636 6.1818 6.1818 0 0 0 0-12.3636zM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm6.3636-3.5455a1.4545 1.4545 0 1 1 0 2.9091 1.4545 1.4545 0 0 1 0-2.9091z', '#E4405F'],
   linkedin: ['M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z', '#0A66C2'],
@@ -1180,7 +1318,7 @@ const CC_ICONS = {
   phone: ['M13.5 2c-5.621 0-10.211 4.443-10.375 10.03-.002.035-.003.07-.003.104l-.001.062v5.427c0 1.888 1.528 3.427 3.4 3.427h2.605c1.383 0 2.5-1.125 2.5-2.515v-4.236c0-1.292-.997-2.352-2.27-2.437v-1.8c1.33.018 2.588.534 3.532 1.466.949.937 1.472 2.18 1.472 3.502 0 .04.004.078.004.118v3.588c0 2.896-2.344 5.25-5.226 5.25H6.966c-1.71 0-3.223-.828-4.19-2.098-.375-.492-1.154-.493-1.53-.002C.75 20.274 1.5 22.5 3.5 22.5h9c5.928 0 10.5-4.572 10.5-10.5S19.428 2 13.5 2z', '#25D366'],
   email: ['M2.5 4.5h19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-19a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2zm9.5 8.75L2.7 6.06a1 1 0 0 0-1.4 1.19l9.6 6.9c.37.27.87.27 1.24 0l9.56-6.9a1 1 0 1 0-1.16-1.62L12 13.25z', '#4f46e5'],
   web: ['M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2c1.9 0 3.63.71 4.97 1.88l-.9.9a1 1 0 0 0-.29.7v.86c0 .28-.22.5-.5.5h-1.4a1 1 0 0 1-.71-.29l-.3-.3a1 1 0 0 1-.29-.71v-.7a1 1 0 0 1 .29-.7l.63-.63A7.96 7.96 0 0 0 12 4zm-5.5 8.5h.9c.28 0 .5.22.5.5v1.4a1 1 0 0 1-.29.71l-.3.3a1 1 0 0 1-.71.29h-.7a1 1 0 0 1-.7-.29l-.63-.63A7.96 7.96 0 0 0 6.5 12.5zm1.4 5h.86c.28 0 .5.22.5.5v.86c0 .28-.11.55-.31.75l-.9.9a7.9 7.9 0 0 1-1.65-3.02l.5-.5a1 1 0 0 1 .5-.49zm6.6 3.6-.9-.9a1 1 0 0 1-.29-.7v-.86c0-.28.22-.5.5-.5h.86c.28 0 .5.11.7.31l.9.9a7.9 7.9 0 0 1-2.77.75z', '#7c3aed'],
-  tg: ['M21.944 8.664c.1.002.321.03.575-.072a1.9 1.9 0 0 0 .418-.285 1.9 1.9 0 0 0 .168-.233l.024-.039c.086-.166.158-.406.196-.68a5.6 5.6 0 0 0 .013-.776 14.9 14.9 0 0 1-.61-2.79c-.31-1.062-1.06-3.226-1.33-4.024-.13.37-.33.848-.59 1.14-.25.28-.53.41-.81.39l3.43 2.6-9.84 6.14a.55.55 0 0 1-.55 0L2.5 8.4c-.1.06-.13.18-.08.28.05.11.18.15.29.09l1.6-.9c.15-.09.34-.05.45.08l.5.65c.12.16.09.38-.07.5l-3.5 2.65c.29.5.67.94 1.13 1.29l3.9-2.94c.16-.12.39-.09.51.07l.51.66c.11.14.3.17.45.09l1.56-.9c.1-.06.23-.02.28.09l4.6 2.86 4.65-1.16c.17-.04.34.04.41.2l.38-.9z', '#229ED9'],
+  tg: ['M23.91 3.79L20.3 20.84c-.25 1.21-.98 1.5-2 .94l-5.5-4.07-2.66 2.57c-.3.3-.55.56-1.1.56-.72 0-.6-.28-.84-.95L5.8 13.9l-5.16-1.62c-1.12-.35-1.13-1.1.24-1.64l21.05-8.12c1.03-.4 1.82.24 1.58 1.24l-.6.02z'],
 };
 function brandSVG(d, color, size = 22) {
   return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="${color}" aria-hidden="true"><path d="${d}"/></svg>`;
@@ -1191,8 +1329,6 @@ function viewContact() {
   const cards = [
     { ic: 'phone', t: t('ct_phone_t'), v: '0912 789 3644', sub: t('ct_phone_s'), href: 'tel:+989127893644' },
     { ic: 'tg', t: t('ct_tg_t'), v: 't.me/amirmotefaker', sub: t('ct_tg_s'), href: 'https://t.me/amirmotefaker' },
-    { ic: 'email', t: t('ct_email_t'), v: 'info@linkresan.ir', sub: t('ct_email_s'), href: 'mailto:info@linkresan.ir' },
-    { ic: 'web', t: t('ct_web_t'), v: 'linkresan.ir', sub: t('ct_web_s'), href: 'https://linkresan.ir/' },
   ];
   app.innerHTML = `
   <div class="view">
@@ -1209,18 +1345,127 @@ function viewContact() {
         <span class="cc-sub">${c.sub}</span>
       </a>`).join('')}
     </div>
-    <div class="contact-map">
-      <h3>📍 ${t('ct_addr_t')}</h3>
-      <p class="adr">${t('ct_addr')}</p>
-      <p class="pc">${t('ct_pc')}</p>
-      <div class="map-btns">
-        <a class="btn btn-brand" target="_blank" rel="noopener" href="https://www.google.com/maps?q=36.3151,50.0190">${t('ct_map_g')}</a>
-        <a class="btn" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=36.3151&mlon=50.0190">${t('ct_map_o')}</a>
-      </div>
-    </div>
     <h3 class="contact-social-title">${t('contact_soc_t')}</h3>
     <div class="contact-social-row">
       ${SOCIALS.map(([n, u]) => `<a class="soc-icon" href="${u}" target="_blank" rel="noopener" aria-label="${n}" title="${n}">${brandSVG(SOCIAL_PATHS[n][0], SOCIAL_PATHS[n][1], 23)}</a>`).join('')}
+    </div>
+  </div>`;
+}
+
+/* ---------- راهنمای صفر تا صد DBA ---------- */
+function viewDBA() {
+  currentView = viewDBA;
+  const app = $('#app');
+  app.innerHTML = `
+  <div class="view">
+    <div class="dba-hero">
+      <div class="dba-hero-badge">🎓</div>
+      <h2>${t('dba_hero_t')}</h2>
+      <p>${t('dba_hero_p')}</p>
+      <div class="dba-hero-chips">
+        <span>${t('dba_chip1')}</span><span>${t('dba_chip2')}</span><span>${t('dba_chip3')}</span>
+      </div>
+    </div>
+
+    <div class="dba-steps">
+      <h3 class="dba-sec-title">${t('dba_steps_t')}</h3>
+      <div class="dba-steps-track">
+        ${[
+          ['1', 'dba_s1_t', 'dba_s1_p', '🧭'],
+          ['2', 'dba_s2_t', 'dba_s2_p', '📝'],
+          ['3', 'dba_s3_t', 'dba_s3_p', '📚'],
+          ['4', 'dba_s4_t', 'dba_s4_p', '🛡️'],
+          ['5', 'dba_s5_t', 'dba_s5_p', '🎯'],
+          ['6', 'dba_s6_t', 'dba_s6_p', '🏆'],
+        ].map(([n, tt, pp, ic]) => `
+        <div class="dba-step">
+          <div class="ds-num">${ic}</div>
+          <b>${t(tt)}</b>
+          <p>${t(pp)}</p>
+        </div>`).join('')}
+      </div>
+    </div>
+
+    <div class="dba-grid2">
+      <div class="dba-card">
+        <h3 class="dba-sec-title">${t('dba_what_t')}</h3>
+        <p>${t('dba_what_p1')}</p>
+        <p>${t('dba_what_p2')}</p>
+        <div class="dba-scope">
+          <b>${t('dba_scope_t')}</b>
+          <div class="scope-bars">
+            ${[
+              ['dba_sc1', 70, '#4f46e5'],
+              ['dba_sc2', 18, '#7c3aed'],
+              ['dba_sc3', 12, '#0ea5e9'],
+            ].map(([k, v, c]) => `
+            <div class="scope-row">
+              <span>${t(k)}</span>
+              <div class="scope-track"><i style="width:${v}%;background:${c}"></i></div>
+              <b>${v}%</b>
+            </div>`).join('')}
+          </div>
+        </div>
+      </div>
+      <div class="dba-card">
+        <h3 class="dba-sec-title">${t('dba_diff_t')}</h3>
+        <table class="dba-cmp">
+          <thead><tr><th>${t('dba_cmp_a')}</th><th>${t('dba_cmp_b')}</th></tr></thead>
+          <tbody>
+            ${[
+              ['dba_cmp1', 'dba_cmp1b'],
+              ['dba_cmp2', 'dba_cmp2b'],
+              ['dba_cmp3', 'dba_cmp3b'],
+              ['dba_cmp4', 'dba_cmp4b'],
+            ].map(([a, b]) => `<tr><td>${t(a)}</td><td>${t(b)}</td></tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="dba-card">
+      <h3 class="dba-sec-title">${t('dba_chart_t')}</h3>
+      <p class="dba-chart-note">${t('dba_chart_p')}</p>
+      <div class="dba-chart">
+        <svg viewBox="0 0 640 300" role="img" aria-label="${t('dba_chart_t')}">
+          <g font-size="11" font-weight="700">
+            ${[
+              ['dba_ch1', 83, 60], ['dba_ch2', 72, 120], ['dba_ch3', 62, 180],
+              ['dba_ch4', 54, 240], ['dba_ch5', 47, 300],
+            ].map(([k, v, y], i) => `
+            <text x="${640 - 14}" y="${y - 6}" text-anchor="end" fill="var(--muted, #64748b)">${t(k)}</text>
+            <rect x="${640 - 14 - 420}" y="${y}" width="420" height="22" rx="6" fill="var(--bg2, #eef1f9)"/>
+            <rect x="${640 - 14 - 420}" y="${y}" width="${420 * v / 100}" height="22" rx="6" fill="${['#4f46e5', '#6d5bd0', '#8b5cf6', '#a78bfa', '#7c3aed'][i]}" opacity=".92"/>
+            <text x="${640 - 14 - 420 - 10}" y="${y + 15}" text-anchor="end" fill="var(--ink, #171e2e)" font-weight="900">${v}%</text>`).join('')}
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="dba-card">
+      <h3 class="dba-sec-title">${t('dba_refs_t')}</h3>
+      <p class="dba-chart-note">${t('dba_refs_p')}</p>
+      <div class="dba-refs">
+        ${[
+          ['📚', 'dba_r1_t', 'dba_r1_p', 'dba_r1_u', 'hbr.org'],
+          ['🏛️', 'dba_r2_t', 'dba_r2_p', 'dba_r2_u', 'aacsb.edu'],
+          ['📊', 'dba_r3_t', 'dba_r3_p', 'dba_r3_u', 'qs.com'],
+          ['🎓', 'dba_r4_t', 'dba_r4_p', 'dba_r4_u', 'acbspglobal.org'],
+        ].map(([ic, tt, pp, uu, host]) => `
+        <a class="dba-ref" href="${t(uu)}" target="_blank" rel="noopener">
+          <span class="dr-ic">${ic}</span>
+          <div><b>${t(tt)}</b><p>${t(pp)}</p><span class="dr-host">${host} ↗</span></div>
+        </a>`).join('')}
+      </div>
+    </div>
+
+    <div class="dba-cta">
+      <h3>${t('dba_cta_t')}</h3>
+      <p>${t('dba_cta_p')}</p>
+      <div class="map-btns">
+        <a class="btn btn-brand" href="exam.html">${t('dba_cta_b1')}</a>
+        <a class="btn" href="cats.html">${t('dba_cta_b2')}</a>
+      </div>
     </div>
   </div>`;
 }
@@ -1241,6 +1486,6 @@ let currentView = null;
   if (langBtn) langBtn.textContent = LANG === 'fa' ? 'EN' : 'فا';
   applyI18n();
   const view = (window.__PAGE__ && window.__PAGE__.view) || 'home';
-  ({ home: viewHome, cats: viewCats, search: viewSearch, exam: viewExamSetup, upload: viewUpload, my: viewMy, about: viewAbout, contact: viewContact }[view] || viewHome)();
+  ({ home: viewHome, cats: viewCats, search: viewSearch, exam: viewExamSetup, upload: viewUpload, my: viewMy, about: viewAbout, contact: viewContact, dba: viewDBA }[view] || viewHome)();
   syncNav();
 })();
