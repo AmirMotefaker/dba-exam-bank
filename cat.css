@@ -59,11 +59,14 @@ details.allq .inner{padding:0 18px 16px}
 .rel a:hover{border-color:var(--brand)}
 footer.site{margin-top:40px;background:var(--card);border-top:1px solid var(--line);padding:22px 0 26px}
 footer.site h4{margin:0 0 8px;font-size:.9rem}
-.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px;max-width:900px;margin:0 auto;padding:0 16px}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1.2fr 2.1fr;gap:24px;max-width:1080px;margin:0 auto;padding:0 16px}
 @media(max-width:640px){.foot-grid{grid-template-columns:1fr}}
 .foot-col h4{margin:0 0 10px;font-size:.92rem;font-weight:900}
 .foot-col p{margin:0;color:var(--muted);font-size:.85rem}
 .foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.foot-col ul.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:5px 10px}
+.foot-col ul.mini a{font-size:.75rem}
+.foot-col p{text-align:justify}
 .foot-col a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:700}
 .foot-col a:hover{color:var(--brand)}
 .foot-social{max-width:900px;margin:20px auto 0;padding:16px 16px 0;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;justify-content:center}

@@ -15,14 +15,15 @@ const I18N = {
     nav_home: '🏠 خانه', nav_cats: 'دسته‌بندی‌ها', nav_exam: 'آزمون',
     nav_search: 'جستجو', nav_upload: 'بارگذاری سوال', nav_about: 'درباره', nav_contact: 'تماس با ما',
     drawer_title: 'بانک سوالات آزمون DBA',
+    brand_name: 'بانک سوالات DBA',
     dr_home: '🏠 صفحه اصلی', dr_cats: '🗂 همه دسته‌بندی‌ها', dr_exam: '📝 شروع آزمون',
     dr_search: '🔍 جستجو', dr_upload: '⬆️ بارگذاری سوال', dr_my: '📥 سوالات من', dr_about: 'ℹ️ درباره', dr_contact: '📞 تماس با ما',
     drawer_sec: 'دسته‌بندی‌ها',
     bn_home: 'خانه', bn_cats: 'دسته‌ها', bn_exam: 'آزمون', bn_search: 'جستجو', bn_upload: 'بارگذاری',
-    foot_about_l1: 'همراه مطمین شما در مسیر قبولی آزمون DBA؛',
-    foot_about_l2: '۵۰۰۰ سوال تستی و تشریحی با پاسخ و توضیح ، رایگان، آفلاین‌پسند و همیشه در دسترس.',
-    foot_quick: 'دسترسی سریع', fl_home: '🏠 صفحه اصلی', fl_cats: '🗂 دسته‌بندی‌ها',
-    fl_exam: '📝 آزمون آنلاین', fl_search: '🔍 جستجو در سوالات', fl_contact: '📞 تماس با ما',
+    foot_about_l1: 'همراه مطمین شما در مسیر قبولی آزمون دکتری مدیریت کسب‌وکار (DBA)',
+    foot_about_l2: 'بانکی کامل از بیش از ۵۰۰۰ سوال تستی و تشریحی با پاسخ و توضیح، در ۲۱ حوزه تخصصی مدیریت؛ کاملاً رایگان، آفلاین‌پسند و همیشه در دسترس.',
+    foot_quick: 'دسترسی سریع', fl_home: 'صفحه اصلی', fl_cats: 'دسته‌بندی‌ها',
+    fl_exam: 'آزمون آنلاین', fl_search: 'جستجو در سوالات', fl_upload: 'بارگذاری سوال', fl_about: 'درباره ما', fl_contact: 'تماس با ما',
     foot_pop: 'دسته‌های پرطرفدار',
     credit_html: 'ساخته شده با ❤️ برای توسعه‌ آموزش در ایران توسط <a class="credit-link" href="https://amirmotefaker.ir/" target="_blank" rel="noopener">امیر متفکر</a>',
     modal_title: '⚠️ توجه', modal_body_default: 'آیا مطمئن هستید؟', modal_ok: 'تأیید', modal_cancel: 'انصراف',
@@ -116,7 +117,7 @@ const I18N = {
     ct_x_t: 'توییتر (X)', ct_x_s: 'اطلاع‌رسانی‌های سریع',
     ct_fb_t: 'فیسبوک', ct_fb_s: 'صفحه رسمی',
     /* ---------- راهنمای صفر تا صد DBA ---------- */
-    nav_dba: 'DBA', dr_dba: '🎓 راهنمای DBA', fl_dba: '🎓 راهنمای DBA',
+    nav_dba: 'DBA', dr_dba: '🎓 راهنمای DBA', fl_dba: 'راهنمای DBA',
     dba_kicker: 'راهنمای جامع و تصویری',
     dba_hero_t: 'DBA چیست؟ صفر تا صد دکتری مدیریت کسب‌وکار',
     dba_hero_p: 'Doctor of Business Administration؛ دکتری حرفه‌ای مدیریت کسب‌وکار برای مدیرانی که می‌خواهند مسئله واقعی سازمانشان را با پژوهش کاربردی حل کنند، نه فقط مطالعه.',
@@ -167,14 +168,15 @@ const I18N = {
     nav_home: '🏠 Home', nav_cats: 'Categories', nav_exam: 'Exam',
     nav_search: 'Search', nav_upload: 'Upload', nav_about: 'About', nav_contact: 'Contact us',
     drawer_title: 'DBA Exam Bank',
+    brand_name: 'DBA Exam Bank',
     dr_home: '🏠 Home', dr_cats: '🗂 All categories', dr_exam: '📝 Start exam',
     dr_search: '🔍 Search', dr_upload: '⬆️ Upload questions', dr_my: '📥 My questions', dr_about: 'ℹ️ About', dr_contact: '📞 Contact us',
     drawer_sec: 'CATEGORIES',
     bn_home: 'Home', bn_cats: 'Cats', bn_exam: 'Exam', bn_search: 'Search', bn_upload: 'Upload',
-    foot_about_l1: 'Your trusted companion on the path to DBA exam success;',
-    foot_about_l2: '5,000 MCQ & essay questions with answers and explanations ، free, offline-friendly and always at hand.',
-    foot_quick: 'Quick links', fl_home: '🏠 Home', fl_cats: '🗂 Categories',
-    fl_exam: '📝 Online exam', fl_search: '🔍 Search questions', fl_contact: '📞 Contact us',
+    foot_about_l1: 'Your trusted companion on the road to passing the DBA exam',
+    foot_about_l2: 'A complete bank of over 5,000 MCQ and essay questions with answers and explanations across 21 specialized management areas; completely free, offline-friendly and always available.',
+    foot_quick: 'Quick links', fl_home: 'Home', fl_cats: 'Categories',
+    fl_exam: 'Online exam', fl_search: 'Search questions', fl_upload: 'Upload questions', fl_about: 'About us', fl_contact: 'Contact us',
     foot_pop: 'Popular categories',
     credit_html: 'Made with ❤️ for the advancement of education in Iran by <a class="credit-link" href="https://amirmotefaker.ir/" target="_blank" rel="noopener">Amir Motefaker</a>',
     modal_title: '⚠️ Notice', modal_body_default: 'Are you sure?', modal_ok: 'OK', modal_cancel: 'Cancel',
@@ -268,7 +270,7 @@ const I18N = {
     ct_x_t: 'Twitter (X)', ct_x_s: 'Quick updates',
     ct_fb_t: 'Facebook', ct_fb_s: 'Official page',
     /* ---------- DBA zero-to-one-hundred guide ---------- */
-    nav_dba: 'DBA', dr_dba: '🎓 DBA guide', fl_dba: '🎓 DBA guide',
+    nav_dba: 'DBA', dr_dba: '🎓 DBA guide', fl_dba: 'DBA guide',
     dba_kicker: 'The complete visual guide',
     dba_hero_t: 'What is a DBA? The zero-to-one-hundred guide',
     dba_hero_p: 'Doctor of Business Administration; a professional doctorate for managers who want to solve real organizational problems through applied research, not just reading.',
@@ -336,14 +338,31 @@ function setLang(l) {
   applyI18n();
   rerender();
 }
+const PAGES_TITLES = {
+  'index.html': ['بانک سوالات آزمون DBA ، ۵۰۰۰ سوال در ۲۱ دسته با آزمون آنلاین رایگان', 'DBA Exam Bank ، 5,000 Questions in 21 Categories with Free Online Exam'],
+  'cats.html': ['همه دسته‌بندی‌های بانک سوالات DBA ، ۲۱ دسته تخصصی با سوال و پاسخ', 'All Question Categories ، 21 Specialized DBA Categories with Answers'],
+  'exam.html': ['آزمون آنلاین DBA ، آزمون تستی و مرور تشریحی از ۲۱ دسته', 'Online DBA Exam ، MCQ Test & Essay Review from 21 Categories'],
+  'search.html': ['جستجو در ۵۰۰۰ سوال بانک DBA', 'Search 5,000 DBA Bank Questions'],
+  'upload.html': ['بارگذاری سوال جدید ، بانک سوالات آزمون DBA', 'Upload a New Question ، DBA Exam Bank'],
+  'my.html': ['سوالات بارگذاری‌شده من ، بانک سوالات آزمون DBA', 'My Uploaded Questions ، DBA Exam Bank'],
+  'about.html': ['درباره بانک سوالات آزمون DBA ، منابع و دقت پاسخ‌ها', 'About the DBA Exam Bank ، Sources & Answer Accuracy'],
+  'contact.html': ['تماس با ما ، بانک سوالات آزمون DBA', 'Contact Us ، DBA Exam Bank'],
+  'dba.html': ['DBA چیست؟ صفر تا صد دکتری مدیریت کسب‌وکار ، بانک سوالات آزمون DBA', 'What is a DBA? The Zero-to-Hundred Guide ، DBA Exam Bank'],
+};
 function applyI18n() {
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('[data-ci]').forEach(el => {
     const c = DBM.cats[+el.dataset.ci]; if (!c) return;
     const n = c.nmcq + c.nessay;
-    el.innerHTML = `${c.emoji} ${esc(catName(c))}<span class="cnt">${num(n)}</span>`;
+    const nm = esc(catName(c));
+    if (el.hasAttribute('data-plain') || el.closest('.site-footer')) el.textContent = nm;
+    else el.innerHTML = `${c.emoji} ${nm}<span class="cnt">${num(n)}</span>`;
   });
+  document.querySelectorAll('[data-cnt]').forEach(el => { el.textContent = num(el.dataset.cnt); });
   const cr = $('#creditLine'); if (cr) cr.innerHTML = t('credit_html');
+  const pg = location.pathname.split('/').pop() || 'index.html';
+  const ttl = PAGES_TITLES[pg];
+  if (ttl) document.title = LANG === 'fa' ? ttl[0] : ttl[1];
 }
 
 /* نرمال‌سازی متن فارسی برای جستجو و تکراری‌سنجی */
