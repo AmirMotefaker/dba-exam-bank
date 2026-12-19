@@ -23,7 +23,7 @@ const I18N = {
     foot_about_l1: 'همراه مطمین شما در مسیر قبولی آزمون دکتری مدیریت کسب‌وکار (DBA)',
     foot_about_l2: 'بانکی کامل از بیش از ۵۰۰۰ سوال تستی و تشریحی با پاسخ و توضیح، در ۲۱ حوزه تخصصی مدیریت؛ کاملاً رایگان، آفلاین‌پسند و همیشه در دسترس.',
     foot_quick: 'دسترسی سریع', fl_home: 'صفحه اصلی', fl_cats: 'دسته‌بندی‌ها',
-    fl_exam: 'آزمون آنلاین', fl_search: 'جستجو در سوالات', fl_upload: 'بارگذاری سوال', fl_about: 'درباره ما', fl_contact: 'تماس با ما',
+    fl_exam: 'آزمون آنلاین', fl_search: 'جستجوی سوال', fl_upload: 'بارگذاری', fl_about: 'درباره ما', fl_contact: 'تماس با ما',
     foot_pop: 'دسته‌های پرطرفدار',
     credit_html: 'ساخته شده با ❤️ برای توسعه‌ آموزش در ایران توسط <a class="credit-link" href="https://amirmotefaker.ir/" target="_blank" rel="noopener">امیر متفکر</a>',
     modal_title: '⚠️ توجه', modal_body_default: 'آیا مطمئن هستید؟', modal_ok: 'تأیید', modal_cancel: 'انصراف',
@@ -162,7 +162,7 @@ const I18N = {
     dba_cta_t: 'آماده‌ای گام بعدی را برداری؟',
     dba_cta_p: 'با بانک ۵۰۰۰ سوالی ما برای آزمون‌های DBA تمرین کن؛ رایگان، بدون ثبت‌نام و با پاسخ و توضیح کامل.',
     dba_cta_b1: '📝 شروع آزمون', dba_cta_b2: '🗂 مرور دسته‌ها',
-    fa_note: 'ℹ️ Note: Questions, options and explanations are in Persian ، the interface is bilingual.'
+    fa_note: 'ℹ️ English translation is in progress; some questions may still appear in Persian.'
   },
   en: {
     nav_home: '🏠 Home', nav_cats: 'Categories', nav_exam: 'Exam',
@@ -176,7 +176,7 @@ const I18N = {
     foot_about_l1: 'Your trusted companion on the road to passing the DBA exam',
     foot_about_l2: 'A complete bank of over 5,000 MCQ and essay questions with answers and explanations across 21 specialized management areas; completely free, offline-friendly and always available.',
     foot_quick: 'Quick links', fl_home: 'Home', fl_cats: 'Categories',
-    fl_exam: 'Online exam', fl_search: 'Search questions', fl_upload: 'Upload questions', fl_about: 'About us', fl_contact: 'Contact us',
+    fl_exam: 'Online exam', fl_search: 'Search', fl_upload: 'Upload', fl_about: 'About us', fl_contact: 'Contact us',
     foot_pop: 'Popular categories',
     credit_html: 'Made with ❤️ for the advancement of education in Iran by <a class="credit-link" href="https://amirmotefaker.ir/" target="_blank" rel="noopener">Amir Motefaker</a>',
     modal_title: '⚠️ Notice', modal_body_default: 'Are you sure?', modal_ok: 'OK', modal_cancel: 'Cancel',
@@ -325,6 +325,26 @@ function t(key, vars) {
 }
 const num = n => { const s = String(n); return LANG === 'fa' ? s.replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]) : s; };
 const catName = c => LANG === 'fa' ? c.name : (c.en || EN_CATS[c.id != null ? c.id : c.i] || c.name);
+/* متن‌های per-lang سوال: en = {q,o,x} برای تستی و {q,a} برای تشریحی */
+const qQ = it => LANG === 'en' && it.en && it.en.q ? it.en.q : it.q;
+const qO = it => LANG === 'en' && it.en && it.en.o ? it.en.o : it.opts;
+const qX = it => LANG === 'en' && it.en && it.en.x ? it.en.x : (it.exp || '');
+const qA = it => LANG === 'en' && it.en && it.en.a ? it.en.a : (it.a || '');
+function attachEN() {
+  if (!window.DBA_DATA_EN || !DB) return;
+  window.DBA_DATA_EN.cats.forEach((c, i) => {
+    const d = DB.cats[i]; if (!d) return;
+    (c.m || []).forEach((e, j) => { if (d.mcq[j]) d.mcq[j].en = e; });
+    (c.e || []).forEach((e, j) => { if (d.essay[j]) d.essay[j].en = e; });
+  });
+}
+function ensureEN(cb) {
+  if (window.DBA_DATA_EN) { attachEN(); cb(); return; }
+  const s = document.createElement('script'); s.src = 'assets/data-en.js';
+  s.onload = () => { attachEN(); cb(); };
+  s.onerror = () => cb();
+  document.head.appendChild(s);
+}
 const optLetter = i => LANG === 'fa' ? ['۱', '۲', '۳', '۴'][i] : String(i + 1);
 const langNote = () => LANG === 'en' ? `<div class="lang-note">${t('fa_note')}</div>` : '';
 
@@ -335,8 +355,8 @@ function setLang(l) {
   document.documentElement.dir = l === 'fa' ? 'rtl' : 'ltr';
   const lb = $('#langBtn'); if (lb) lb.textContent = l === 'fa' ? 'EN' : 'فا';
   closeDrawer();
-  applyI18n();
-  rerender();
+  if (l === 'en' && DB && !window.DBA_DATA_EN) ensureEN(() => { applyI18n(); rerender(); });
+  else { applyI18n(); rerender(); }
 }
 const PAGES_TITLES = {
   'index.html': ['بانک سوالات آزمون DBA ، ۵۰۰۰ سوال در ۲۱ دسته با آزمون آنلاین رایگان', 'DBA Exam Bank ، 5,000 Questions in 21 Categories with Free Online Exam'],
@@ -355,7 +375,8 @@ function applyI18n() {
     const c = DBM.cats[+el.dataset.ci]; if (!c) return;
     const n = c.nmcq + c.nessay;
     const nm = esc(catName(c));
-    if (el.hasAttribute('data-plain') || el.closest('.site-footer')) el.textContent = nm;
+    if (el.hasAttribute('data-plain')) el.textContent = nm;
+    else if (el.closest('.site-footer')) el.textContent = LANG === 'fa' ? (c.sh || c.name) : (c.se || c.en || c.name);
     else el.innerHTML = `${c.emoji} ${nm}<span class="cnt">${num(n)}</span>`;
   });
   document.querySelectorAll('[data-cnt]').forEach(el => { el.textContent = num(el.dataset.cnt); });
@@ -409,8 +430,14 @@ function ensureData() {
       try {
         DB = window.DBA_DATA;
         DB.cats.forEach((c, i) => c.id = i);
-        buildDupIndex();
-        res(DB);
+        const done = () => { buildDupIndex(); res(DB); };
+        if (LANG === 'en' && !window.DBA_DATA_EN) {
+          const e = document.createElement('script');
+          e.src = 'assets/data-en.js';
+          e.onload = () => { attachEN(); done(); };
+          e.onerror = () => done();
+          document.head.appendChild(e);
+        } else { attachEN(); done(); }
       } catch (e) { rej(e); }
     };
     s.onerror = () => rej(new Error('data load failed'));
@@ -508,10 +535,10 @@ function qCardMCQ(m, opts = {}) {
   const c = document.createElement('div'); c.className = 'q-card';
   let inner = `<div class="q-head"><span class="q-num">${opts.num ? num(opts.num) : '•'}</span>
     <span class="badge mcq">${t('badge_mcq')}</span>${opts.user ? `<span class="badge user">${t('badge_user')}</span>` : ''}
-    <p class="q-text">${esc(m.q)}</p></div>
-    <div class="opts">${m.opts.map((o, j) => `<div class="opt" data-j="${j}" role="button" tabindex="0"><span class="no">${optLetter(j)}</span>${esc(o)}</div>`).join('')}</div>
+    <p class="q-text">${esc(qQ(m))}</p></div>
+    <div class="opts">${qO(m).map((o, j) => `<div class="opt" data-j="${j}" role="button" tabindex="0"><span class="no">${optLetter(j)}</span>${esc(o)}</div>`).join('')}</div>
     <details class="ans"><summary>${t('show_answer')}</summary>
-      <div class="ans-box"><span class="exp-title">${t('explanation')}</span>${esc(m.exp || '،')}</div>
+      <div class="ans-box"><span class="exp-title">${t('explanation')}</span>${esc(qX(m) || '،')}</div>
     </details>`;
   if (opts.delId != null) inner += `<div style="padding:0 18px 14px"><button class="btn btn-danger" data-del="${opts.delId}" style="padding:7px 16px;font-size:.8rem">${t('del_q')}</button></div>`;
   c.innerHTML = inner;
@@ -542,9 +569,9 @@ function qCardEssay(e, opts = {}) {
   const c = document.createElement('div'); c.className = 'q-card';
   c.innerHTML = `<div class="q-head"><span class="q-num">${opts.num ? num(opts.num) : '•'}</span>
     <span class="badge">${t('badge_essay')}</span>${opts.user ? `<span class="badge user">${t('badge_user')}</span>` : ''}
-    <p class="q-text">${esc(e.q)}</p></div>
+    <p class="q-text">${esc(qQ(e))}</p></div>
     <details class="ans"><summary>${t('show_essay_answer')}</summary>
-      <div class="ans-box">${esc(e.a || '،')}</div>
+      <div class="ans-box">${esc(qA(e) || '،')}</div>
     </details>
     ${opts.delId != null ? `<div style="padding:0 18px 14px"><button class="btn btn-danger" data-del="${opts.delId}" style="padding:7px 16px;font-size:.8rem">${t('del_q')}</button></div>` : ''}`;
   return c;
@@ -681,8 +708,8 @@ function renderSearch() {
   const hits = [];
   const passType = ty => state.searchType === 'all' || state.searchType === ty;
   DB.cats.forEach(c => {
-    if (passType('mcq')) c.mcq.forEach(m => { if (matchQ(m.q, m.exp, m.opts)) hits.push({ cat: c, t: 'mcq', o: m }); });
-    if (passType('essay')) c.essay.forEach(e => { if (matchQ(e.q, e.a)) hits.push({ cat: c, t: 'essay', o: e }); });
+    if (passType('mcq')) c.mcq.forEach(m => { if (matchQ(m.q, m.exp, m.opts) || (m.en && matchQ(m.en.q, m.en.x, m.en.o))) hits.push({ cat: c, t: 'mcq', o: m }); });
+    if (passType('essay')) c.essay.forEach(e => { if (matchQ(e.q, e.a) || (e.en && matchQ(e.en.q, e.en.a))) hits.push({ cat: c, t: 'essay', o: e }); });
   });
   userQs.forEach(u => { if (matchQ(u.q, u.exp || u.a, u.opts)) hits.push({ cat: u.cat >= 0 ? DBM.cats[u.cat] : null, t: u.type, o: u, user: true }); });
   function matchQ(q, extra, opts) {
@@ -811,9 +838,9 @@ function renderMcqStep() {
     <div class="exam-card">
       ${catNameTxt ? `<div style="font-size:.75rem;color:var(--muted);font-weight:800;margin-bottom:6px">${DB.cats[q.catId] ? DB.cats[q.catId].emoji + ' ' : ''}${esc(catNameTxt)}</div>` : ''}
       <div class="q-no">${t('q_no', { i: num(ex.idx + 1) })}</div>
-      <p class="q-txt">${esc(q.q)}</p>
+      <p class="q-txt">${esc(qQ(q))}</p>
       <div id="examOpts">
-        ${q.opts.map((o, j) => `
+        ${qO(q).map((o, j) => `
           <button class="exam-opt ${ex.answers[ex.idx] === j ? 'sel' : ''}" data-j="${j}">
             <span class="no">${optLetter(j)}</span><span>${esc(o)}</span>
           </button>`).join('')}
@@ -872,9 +899,9 @@ function renderEssayStep() {
     <div class="exam-card">
       ${e.catId >= 0 && DB.cats[e.catId] ? `<div style="font-size:.75rem;color:var(--muted);font-weight:800;margin-bottom:6px">${DB.cats[e.catId].emoji} ${esc(catName(DB.cats[e.catId]))}</div>` : ''}
       <div class="q-no">${t('review_no', { i: num(ex.idx + 1) })}</div>
-      <p class="q-txt">${esc(e.q)}</p>
+      <p class="q-txt">${esc(qQ(e))}</p>
       <details class="ans" style="padding:0"><summary>${t('show_sample')}</summary>
-        <div class="ans-box">${esc(e.a || '،')}</div>
+        <div class="ans-box">${esc(qA(e) || '،')}</div>
       </details>
       <div class="exam-nav">
         <button class="btn" id="examPrev" ${ex.idx === 0 ? 'disabled' : ''}>${t('btn_prev')}</button>
@@ -950,9 +977,9 @@ function renderExamResult() {
     c.innerHTML = `
       <div class="q-head"><span class="q-num">${num(i + 1)}</span>
         <span class="badge ${ok ? 'mcq' : ''}" style="${ok ? '' : 'background:var(--bad-soft);color:var(--bad)'}">${ok ? t('v_ok') : t('v_bad')}</span>
-        <p class="q-text">${esc(q.q)}</p></div>
+        <p class="q-text">${esc(qQ(q))}</p></div>
       <div class="opts">
-        ${q.opts.map((o, j) => {
+        ${qO(q).map((o, j) => {
       let cls = '';
       if (j === q.ans) cls = 'correct';
       else if (j === userA) cls = 'wrong';
@@ -960,7 +987,7 @@ function renderExamResult() {
     }).join('')}
       </div>
       <div style="padding:10px 18px 16px">
-        <div class="ans-box" style="margin:0"><span class="exp-title">${t('explanation')}</span>${esc(q.exp || '،')}</div>
+        <div class="ans-box" style="margin:0"><span class="exp-title">${t('explanation')}</span>${esc(qX(q) || '،')}</div>
       </div>`;
     list.appendChild(c);
   });
@@ -1523,8 +1550,12 @@ let currentView = null;
   document.documentElement.lang = LANG === 'fa' ? 'fa' : 'en';
   document.documentElement.dir = LANG === 'fa' ? 'rtl' : 'ltr';
   if (langBtn) langBtn.textContent = LANG === 'fa' ? 'EN' : 'فا';
-  applyI18n();
-  const view = (window.__PAGE__ && window.__PAGE__.view) || 'home';
-  ({ home: viewHome, cats: viewCats, search: viewSearch, exam: viewExamSetup, upload: viewUpload, my: viewMy, about: viewAbout, contact: viewContact, dba: viewDBA }[view] || viewHome)();
-  syncNav();
+  const boot = () => {
+    applyI18n();
+    const view = (window.__PAGE__ && window.__PAGE__.view) || 'home';
+    ({ home: viewHome, cats: viewCats, search: viewSearch, exam: viewExamSetup, upload: viewUpload, my: viewMy, about: viewAbout, contact: viewContact, dba: viewDBA }[view] || viewHome)();
+    syncNav();
+  };
+  attachEN();
+  boot();
 })();

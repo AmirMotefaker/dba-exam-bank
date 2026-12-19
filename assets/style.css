@@ -375,15 +375,16 @@ textarea.raw-text:focus{border-color:var(--brand)}
 }
 .foot-grid{
   max-width:1200px; margin:0 auto; display:grid; gap:28px;
-  grid-template-columns:1.5fr 1.35fr 2.15fr;
+  grid-template-columns:1.4fr 1.4fr 2.2fr;
 }
-@media(max-width:920px){ .foot-grid{grid-template-columns:1fr 1fr} }
-@media(max-width:560px){ .foot-grid{grid-template-columns:1fr} .foot-col ul.mini{grid-template-columns:repeat(2,1fr)} }
 .foot-col h4{margin:0 0 12px; font-size:.95rem; font-weight:900; color:var(--ink)}
 .foot-col p{margin:0; color:var(--muted); font-size:.86rem}
 .foot-col ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
-.foot-col ul.mini{display:grid; grid-template-columns:repeat(4,1fr); gap:6px 12px}
-.foot-col ul.mini a{font-size:.78rem}
+.foot-col{min-width:0}
+.foot-col ul.mini{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px 12px}
+.foot-col ul.mini a{font-size:.72rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+@media(max-width:920px){ .foot-grid{grid-template-columns:1fr 1fr} }
+@media(max-width:560px){ .foot-grid{grid-template-columns:1fr} .foot-col ul.mini{grid-template-columns:repeat(2,minmax(0,1fr))} }
 .foot-col p{text-align:justify}
 .foot-col a{color:var(--muted); text-decoration:none; font-size:.88rem; font-weight:600; transition:.15s}
 .foot-col a:hover{color:var(--brand)}

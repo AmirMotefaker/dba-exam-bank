@@ -60,12 +60,13 @@ details.allq .inner{padding:0 18px 16px}
 footer.site{margin-top:40px;background:var(--card);border-top:1px solid var(--line);padding:22px 0 26px}
 footer.site h4{margin:0 0 8px;font-size:.9rem}
 .foot-grid{display:grid;grid-template-columns:1.3fr 1.2fr 2.1fr;gap:24px;max-width:1080px;margin:0 auto;padding:0 16px}
-@media(max-width:640px){.foot-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.foot-grid{grid-template-columns:1fr} .foot-col ul.mini{grid-template-columns:repeat(2,minmax(0,1fr))} .foot-col ul.mini a{white-space:normal}}
 .foot-col h4{margin:0 0 10px;font-size:.92rem;font-weight:900}
 .foot-col p{margin:0;color:var(--muted);font-size:.85rem}
 .foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.foot-col ul.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:5px 10px}
-.foot-col ul.mini a{font-size:.75rem}
+.foot-col{min-width:0}
+.foot-col ul.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px 10px}
+.foot-col ul.mini a{font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .foot-col p{text-align:justify}
 .foot-col a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:700}
 .foot-col a:hover{color:var(--brand)}
@@ -79,3 +80,7 @@ footer.site h4{margin:0 0 8px;font-size:.9rem}
 .lang-note{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:.85rem;font-weight:700;color:var(--ink2);margin:10px 0 4px}
 @media(max-width:640px){.hcta{width:100%;text-align:center;margin:8px 0 0}}
 @media print{header.site,.cta-box,footer.site,.lang-btn,.no-print{display:none!important}}
+
+/* متن دوزبانه سوالات */
+[dir="ltr"] .fa-t{display:none}
+[dir="rtl"] .en-t{display:none}
